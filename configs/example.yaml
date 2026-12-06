@@ -1,0 +1,12 @@
+- src_im: images/armchair.png
+  insp_im: images/sofa.png
+  src_prompt: an armchair
+  insp_prompt: a sofa
+  src_tar_txt: an armchair
+  insp_tar_txt: a sofa
+
+# For identical prompts/targets, insp_prompt and src_tar_txt may be omitted.
+- src_im: images/baseball_hat.png
+  insp_im: images/beanie.png
+  src_prompt: a hat
+  insp_tar_txt: hat

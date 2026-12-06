@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <script src="anchor-navigation.js"></script>
+    <!-- <link href="resources/archive.svg" rel="shortcut icon" type="image/x-icon"/> -->
+    <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+        integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <meta property="og:image" content="resources/teaser.png" />
+    <meta property="og:title" content="Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing" />
+    <meta property="og:description" content="A training-free method for exploring how a single reference can inspire many different edits." />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script crossorigin="anonymous" src="https://kit.fontawesome.com/ff1cbacea5.js"></script>
+    <link href="teaser-explorer.css" rel="stylesheet">
+    <link href="multiple-inspirations.css" rel="stylesheet">
+    <script type="module" src="multiple-inspirations.js"></script>
+    <script src="explorer-playback.js" defer></script>
+    <script src="explorer-image-loader.js" defer></script>
+    <script src="teaser-explorer.js" defer></script>
+    <link href="paper-sections.css" rel="stylesheet">
+    <link href="scale-intuition.css" rel="stylesheet">
+    <script src="scale-intuition.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Top Navigation Bar -->
+    <nav id="navbar_top" class="navbar sticky-top navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-xl">
+            <a class="navbar-brand fw-bold" href="">Inspiration Sliders</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav"
+                aria-controls="main_nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="main_nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#abstract">Abstract</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#insp-space">Intuition</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#method">Method</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#multiple-inspirations">Mult. Insps.</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#paper">Paper</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#bibtex">Citation</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- end nav bar -->
+
+    <main class="container-xl py-1">
+            <!-- top button -->
+            <button type="button" class="btn btn-danger btn-floating btn-lg" id="btn-back-to-top">
+                <i class="fas fa-arrow-up"></i>
+            </button>
+            <!-- end top button -->
+
+            <!-- top - author names, affiliation and links -->
+            <header class="mb-4">
+                <div class="text-center">
+                    <h1 class="paper-title mt-2">Inspiration Sliders<br><span class="paper-subtitle">Exploring Inspiration with Training-Free Image Editing</span></h1>
+                    <!-- <h4>Published in</h4> -->
+                    <div>
+                        <div class="row justify-content-center g-4">
+                            <div class="col-auto">
+                                <span style="font-size: 24px;"><a href="https://hilamanor.github.io/"
+                                        rel="noopener noreferrer" target="_blank">Hila Manor*</a></span>
+                            </div>
+                            <div class="col-auto">
+                                <span style="font-size: 24px;"><a href="https://matankleiner.github.io/"
+                                        rel="noopener noreferrer" target="_blank">Matan Kleiner*</a></span>
+                            </div>
+                            <div class="col-auto">
+                                <span style="font-size: 24px;"><a href="https://tomer.net.technion.ac.il/"
+                                        rel="noopener noreferrer" target="_blank">Tomer Michaeli</a></span>
+                            </div>
+                        </div>
+                        <p class="text-muted mb-1" style="font-size: 10pt;">*Equal contribution</p>
+                    </div>
+                    <p class="text-center affiliation" style="font-size: 15pt;">Faculty of Electrical and Computer
+                        Engineering
+                        <br /> Technion – Israel Institute of Technology
+                    </p>
+                    <div>
+                        <div class="row justify-content-center g-2">
+                            <div class="col-auto">
+                                <a class="btn btn-outline-primary" href="https://arxiv.org/abs/2612.11002"
+                                    rel="noopener noreferrer" role="button" style="font-size: 20px;" target="_blank"><i
+                                        class="ai ai-arxiv" aria-hidden="true" style="color: #b31b1b;"></i> ArXiv</a>
+                            </div>
+                            <div class="col-auto">
+                                <a class="btn btn-outline-primary" href='resources/supp.pdf' role="button"
+                                    style="font-size: 20px;"><i class="fas fa-file-pdf"></i> Supplementary</a>
+                            </div>
+                            <div class="col-auto">
+                                <a class="btn btn-outline-primary"
+                                    href="https://github.com/hilamanor/InspirationSliders" rel="noopener noreferrer"
+                                    role="button" style="font-size: 20px;" target="_blank"><i class="fab fa-github" style="color: black;"></i>
+                                    Code</a>
+                            </div>
+                            <div class="col-auto">
+                                <a class="btn btn-outline-primary"
+                                    href="https://huggingface.co/spaces/hilamanor/InspirationSliders" rel="noopener noreferrer"
+                                    role="button" style="font-size: 20px;" target="_blank">
+                                    🤗 Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <!-- end top -->
+
+            <div class="row justify-content-center mt-4">
+                <div class="col-12 col-lg-8">
+                    <p class="rounded border-start border-primary border-3 p-3 mb-0" style="background-color: #f2f2f2;">
+                        <span class="fw-bold text-primary">TL;DR:</span> 
+                        A training-free method for exploring how a single reference can inspire many different edits.
+                    </p>
+                </div>
+            </div>
+
+            <section id="top-explorer" class="teaser-explorer expanded-explorer" aria-label="Explore the inspiration space">
+                <div class="teaser-examples" role="group" aria-label="Examples">
+                <button type="button" disabled aria-label="Explore a bag → a bag" aria-pressed="true">
+                    <span class="teaser-thumbnail-pair"><img src="resources/teaser_images/explorer--0-image_a.jpg" alt="" loading="eager" fetchpriority="high"><img src="resources/teaser_images/explorer--0-image_b.jpg" alt="" loading="eager" fetchpriority="high"></span>
+                    <span class="teaser-example-title">a bag → a bag</span>
+                </button>
+                <button type="button" disabled aria-label="Explore a building → a pyramid" aria-pressed="false">
+                    <span class="teaser-thumbnail-pair"><img src="resources/teaser_images/explorer--1-image_a.jpg" alt="" loading="eager" fetchpriority="high"><img src="resources/teaser_images/explorer--1-image_b.jpg" alt="" loading="eager" fetchpriority="high"></span>
+                    <span class="teaser-example-title">a building → a pyramid</span>
+                </button>
+                <button type="button" disabled aria-label="Explore a cookie → a cupcake" aria-pressed="false">
+                    <span class="teaser-thumbnail-pair"><img src="resources/teaser_images/explorer--2-image_a.jpg" alt="" loading="eager" fetchpriority="high"><img src="resources/teaser_images/explorer--2-image_b.jpg" alt="" loading="eager" fetchpriority="high"></span>
+                    <span class="teaser-example-title">a cookie → a cupcake</span>
+                </button>
+                <button type="button" disabled aria-label="Explore a lion → a deer" aria-pressed="false">
+                    <span class="teaser-thumbnail-pair"><img src="resources/teaser_images/explorer--3-image_a.jpg" alt="" loading="eager" fetchpriority="high"><img src="resources/teaser_images/explorer--3-image_b.jpg" alt="" loading="eager" fetchpriority="high"></span>
+                    <span class="teaser-example-title">a lion → a deer</span>
+                </button>
+                <button type="button" disabled aria-label="Explore an armchair → a chair" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/0-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/0-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">an armchair → a chair</span></button>
+                <button type="button" disabled aria-label="Explore a cookie → a pretzel" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/1-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/1-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a cookie → a pretzel</span></button>
+                <button type="button" disabled aria-label="Explore a building → a building" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/2-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/2-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a building → a building</span></button>
+                <button type="button" disabled aria-label="Explore a building → a building" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/3-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/3-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a building → a building</span></button>
+                <button type="button" disabled aria-label="Explore a bag → a bag" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/4-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/4-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a bag → a bag</span></button>
+                <button type="button" disabled aria-label="Explore a cat → a lion" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/5-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/5-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a cat → a lion</span></button>
+                <button type="button" disabled aria-label="Explore a shoe → a shoe" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/6-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/6-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a shoe → a shoe</span></button>
+                <button type="button" disabled aria-label="Explore a flower → a flower" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/7-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/7-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a flower → a flower</span></button>
+                <button type="button" disabled aria-label="Explore a car → a car" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/8-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/8-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a car → a car</span></button>
+                <button type="button" disabled aria-label="Explore a shoe → a shoe" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/9-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/9-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a shoe → a shoe</span></button>
+                <button type="button" disabled aria-label="Explore a chair → a sofa" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/10-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/10-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a chair → a sofa</span></button>
+                <button type="button" disabled aria-label="Explore a flower → a flower" aria-pressed="false"><span class="teaser-thumbnail-pair"><img src="resources/results-explorer/11-image_a.jpg" alt="" loading="lazy"><img src="resources/results-explorer/11-image_b.jpg" alt="" loading="lazy"></span><span class="teaser-example-title">a flower → a flower</span></button>
+                </div>
+                <div class="teaser-stage">
+                    <div class="teaser-references">
+                        <figure><img id="teaser-source" src="resources/teaser_images/explorer--0-image_a.jpg"
+                                alt="Source bag">
+                            <figcaption>Source</figcaption>
+                        </figure>
+                        <figure><img id="teaser-reference" src="resources/teaser_images/explorer--0-image_b.jpg"
+                                alt="Inspiration bag">
+                            <figcaption>Inspiration</figcaption>
+                        </figure>
+                    </div>
+                    <figure class="teaser-result"><img id="teaser-result"
+                            src="resources/teaser_images/explorer--0-full-1-11.jpg" alt="Bag inspired by the reference">
+                        <figcaption>Result</figcaption>
+                    </figure>
+                    <div class="teaser-controls" hidden>
+                        <div class="teaser-control"><label for="teaser-strength">Inspiration <span
+                                    class="teaser-label-detail">Magnitude</span></label><span
+                                class="teaser-endpoint">More</span><input id="teaser-strength" type="range" min="0"
+                                max="13" step="1" value="11"><span class="teaser-endpoint">Less</span></div>
+                        <div class="teaser-control"><label for="teaser-scale">Inspiration <span
+                                    class="teaser-label-detail">Cutoff Scale</span></label><span
+                                class="teaser-endpoint">Coarse</span><input id="teaser-scale" type="range" min="0" max="2"
+                                step="1" value="1"><span class="teaser-endpoint">Fine</span></div>
+                    </div>
+                </div>
+                <p id="teaser-status" role="status"></p><noscript>
+                    <p>Enable JavaScript to explore more results.</p>
+                </noscript>
+            </section>
+
+            <section id="abstract" class="anchor row justify-content-center mt-3 mb-3" aria-label="Abstract">
+                <div class="col col-lg-8">
+                    <h2 class="text-center mb-3">Abstract</h2>
+                    <p>
+                        Inspiration is a catalyst for creativity, as novel ideas often originate from existing sources. However, translating influences into concrete visual creations is a challenging process. While image editing models hold great promise for bridging this gap, they ask users to express their desired changes through carefully crafted textual prompts, requiring users to articulate an outcome they may not yet envision. Visual references offer a more intuitive means of conveying creative intent. Yet, existing reference-based image editing approaches  typically produce a single interpretation of a source-reference pair, leaving unexplored the broader  <i>Inspiration Space</i> – the many ways one image can inspire the transformation of another. Inspirational editing can range from modifying subtle visual features while preserving the original structure to making substantial transformations that completely alter a subject's form. To give users access to this space, we propose <i>Inspiration Sliders</i>, a training-free method that uses a pretrained image-editing model to provide complementary controls over the spatial scales and the degree to which a reference image influences the edit. By allowing users to explore how a reference can inspire an edit result, Inspiration Sliders opens new possibilities for visual ideation and creative discovery.
+                    </p>
+                </div>
+            </section>
+            <hr>
+
+            <!-- video of a talk about your paper (youtube embedding) -->
+            <!-- <div class="text-center"><h1>Talk</h1></div>
+		<p align="center">
+			<iframe width="560" height="315" src="https://www.youtube.com/embed/ly36kn0ug4k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>		</p> -->
+
+
+        <!-- Paper -->
+        <section id="insp-space" class="anchor paper-section my-4" aria-labelledby="space-heading">
+            <h2 id="space-heading" class="text-center mb-2">Intuition</h2>
+            <div class="row justify-content-center">
+                <div class="col col-lg-10">
+                    <p>                
+                        A single image can inspire many different transformations of another. 
+                        Its colors and textures might suggest subtle changes, while its shape might inspire a larger redesign.
+                        We call the space of all possible ways a reference image can inspire the transformation of a source image the <strong>Inspiration Space</strong>.
+                    </p>
+                    <p>
+                        Rather than producing a single interpretation of a reference, we let users explore different possibilities through two complementary controls: the <strong>inspiration cutoff scale</strong> and the <strong>inspiration magnitude</strong>.
+                    </p>
+                    <p>
+                        Intuitively, we first choose which spatial scales of the source to preserve, determining how much of its structure can change (the inspiration cutoff scale).
+                        We then control how strongly the reference influences the remaining scales, gradually introducing more of its characteristics into the edited image (the inspiration magnitude).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="scale-intuition my-4" aria-label="Interactive scale intuition">
+            <div class="scale-intuition-stage">
+                <svg viewBox="0 0 720 380" role="img" aria-labelledby="scale-plot-title scale-plot-description">
+                    <title id="scale-plot-title">Feature contribution across scales</title>
+                    <desc id="scale-plot-description">Source and inspiration each contribute 50 percent across all scales.</desc>
+                    <defs>
+                        <marker id="scale-axis-arrow" viewBox="0 0 10 10" refX="8" refY="5"
+                            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                            <path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor" />
+                        </marker>
+                    </defs>
+                    <g class="scale-plot-ticks">
+                        <text x="62" y="309" text-anchor="end">0</text>
+                        <text x="62" y="59" text-anchor="end">100</text>
+                    </g>
+                    <path class="scale-cutoff-marker" d="M 660 55 V 305" hidden />
+                    <path class="scale-inspiration-line" d="M 80 180 H 660" />
+                    <path class="scale-source-line" d="M 80 180 H 660" />
+                    <path class="scale-plot-axis" d="M 80 320 V 30 M 80 305 H 685"
+                        marker-end="url(#scale-axis-arrow)" />
+                    <path class="scale-plot-axis" d="M 80 305 V 30" marker-end="url(#scale-axis-arrow)" />
+                    <text class="scale-plot-label" x="375" y="357" text-anchor="middle">Scale</text>
+                    <text class="scale-plot-label" transform="translate(25 175) rotate(-90)"
+                        text-anchor="middle">Used %</text>
+                </svg>
+                <div class="scale-intuition-controls" hidden>
+                    <div class="scale-intuition-control">
+                        <label for="scale-reference">Inspiration Magnitude</label>
+                        <span class="scale-endpoint">More</span>
+                        <input id="scale-reference" type="range" min="0" max="100" value="50" step="1">
+                        <span class="scale-endpoint">Less</span>
+                        <output for="scale-reference">50%</output>
+                    </div>
+                    <div class="scale-intuition-control">
+                        <label for="scale-cutoff">Inspiration Cutoff Scale</label>
+                        <span class="scale-endpoint">High</span>
+                        <input id="scale-cutoff" type="range" min="0" max="100" value="100" step="1"
+                            aria-valuemin="20">
+                        <span class="scale-endpoint">Low</span>
+                        <output for="scale-cutoff">100%</output>
+                    </div>
+                </div>
+            </div>
+            <div class="scale-intuition-legend">
+                <button class="scale-autoplay" type="button" aria-pressed="true"
+                    aria-label="Pause auto-play" title="Pause auto-play" hidden>
+                    <span class="scale-play-icon" aria-hidden="true"></span>
+                    <span class="scale-pause-icon" aria-hidden="true"></span>
+                </button>
+                <span><i class="scale-source-swatch" aria-hidden="true"></i>Source Features</span>
+                <span><i class="scale-inspiration-swatch" aria-hidden="true"></i>Inspiration Features</span>
+            </div>
+            <p class="figure-caption slider-invitation mt-3"><strong>Try the sliders</strong>: lower the cutoff scale to preserve more source features at even smaller
+                scales, and increase reference inspiration to use more inspiration features below the cutoff.</p>
+            <noscript><p>Enable JavaScript to adjust the feature contributions.</p></noscript>
+        </section>
+
+        <section id="method" class="anchor paper-section my-4" aria-labelledby="method-heading">
+            <h2 id="method-heading" class="text-center mb-2">Method</h2>
+            <div class="row justify-content-center">
+                <div class="col col-lg-10">
+                    <p>We use a pretrained text-to-image flow model that supports image editing via conditioning on a reference image. 
+                        In its native operation, it generates an image through an iterative process that starts from noise, <var class="math-symbol">x<sub>T</sub></var>, and gradually transforms into a clean image in <var class="math-symbol">T</var> steps.
+                        In each step, the model accepts a noisy version of the image, <var class="math-symbol">x<sub>t</sub></var>, a reference image, and a text prompt.
+                    </p>
+                    <p>
+                        To enable inspiration-based editing, we therefore modify the model's generation process.
+                        Given source and reference images, we employ two generation branches: a <span class="method-orange">generative branch</span> 
+                        <!-- (<span class="method-orange">orange</span>) -->
+                        and a <span class="method-purple">reference branch</span>. 
+                        <!-- (<span class="method-purple">purple</span>). -->
+                        Both are initialized with the same noise <var class="math-symbol">x<sub>T</sub></var> and share the latent <var class="math-symbol">x<sub>t</sub></var> produced by the generative branch at the previous timestep.
+                        The generative branch is conditioned on the source image and the subject text, while the reference branch is conditioned on the reference image and the same subject text.
+                    </p>
+                    <p>
+                        During each generation step, the <span class="method-yellow">feature manipulation module</span> 
+                        <!-- (<span class="method-yellow">yellow</span>) -->
+                        extracts queries, keys, and values from both branches, and computes text-based query-key similarity to establish correspondences maps.
+                        Then context features are matched based on text-relevance ranking. Finally, matched tokens are interpolated according to the inspiration magnitude <var class="math-symbol">α</var>, before being injected into the generative branch.
+                        To control the inspiration cutoff scale, we leverage the progressive nature of flow-based models, by introducing feature interpolation only from a chosen intermediate timestep <var class="math-symbol">t</var>.
+                    </p>
+                </div>
+            </div>
+            <figure class="my-4">
+                <img class="img-fluid w-100" src="resources/paper-figures/method.jpg" width="2400" height="738" loading="lazy"
+                    alt="Method overview: source and reference branches, text-based feature correspondence, and attention token interpolation.">
+                <!-- <figcaption class="figure-caption mt-3">Source and reference features are matched by their relevance to -->
+                    <!-- the subject text. Matched features are mixed and injected into the generating branch.</figcaption> -->
+            </figure>
+        </section>
+
+        <hr>
+
+        <section id="multiple-inspirations" class="multiple-inspirations anchor paper-section my-4"
+                 aria-labelledby="multiple-inspirations-heading">
+            <h2 id="multiple-inspirations-heading" class="text-center mb-2">Multiple Inspirations</h2>
+            <div class="row justify-content-center">
+                <div class="col col-lg-10">
+                    <p>By reusing an edited output as the source image, <i>Inspiration Sliders</i> enables chaining edits guided by multiple inspirations.</p>
+                </div>
+            </div>
+            <div class="mi-toolbar" role="group" aria-label="Multiple inspiration examples"></div>
+            <div class="mi-layout">
+                <div class="mi-inputs">
+                    <figure><figcaption>A · Original source</figcaption><img alt="Original source" width="800" height="800"></figure>
+                    <figure><figcaption>B · First inspiration</figcaption><img alt="First inspiration" width="800" height="800"></figure>
+                    <figure class="mi-future" aria-hidden="true"><figcaption>First edit</figcaption><img alt="First edit" width="800" height="800"></figure>
+                    <div class="mi-c-slot">
+                        <figure class="mi-future" aria-hidden="true"><figcaption>C · Second inspiration</figcaption><img alt="Second inspiration" width="800" height="800"></figure>
+                        <div class="mi-branches" hidden>
+                            <div><div class="mi-choices"></div></div>
+                            <div><div class="mi-results"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mi-frame" aria-busy="true"><img alt="Chained inspiration edit" width="800" height="800"><span class="mi-result-label">Result</span></div>
+                <div class="mi-world">
+                    <div class="mi-flight">
+                        <div class="mi-globe"></div>
+                        <div class="mi-controls">
+                            <button type="button" data-mi-play disabled>Start</button>
+                            <button type="button" data-mi-back disabled>Go back</button>
+                        </div>
+                        <p class="mi-hint">Drag the plane to explore the current leg, or use the playback controls.</p>
+                    </div>
+                </div>
+            </div>
+            <p class="mi-message" role="status" aria-live="polite"></p>
+            <div class="text-center"><button type="button" class="mi-retry" hidden>Retry</button></div>
+        </section>
+
+        <hr  class="mb-4" />
+        <section id="paper" class="anchor mb-3" aria-label="Paper layout option 2">
+            <div class="text-center">
+                <h2 class="mb-2">
+                    Paper
+                </h2>
+            </div>
+            <div class="row justify-content-center align-items-center g-4">
+                <div class="col-md-auto text-center">
+                    <img alt="Paper Preview" class="layered-paper-big" src="./resources/paper.jpg"
+                        style="max-height: 200px; width: auto;" />
+                </div>
+                <div class="col-md-auto">
+                    <p style="font-size: 14pt; line-height: 1.5; margin-bottom: 12px;">
+                        <strong>Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing</strong>
+                        <br />
+                        <span class="text-muted" style="font-size: 12pt;">Hila Manor*, Matan Kleiner*, Tomer
+                            Michaeli</span>
+                    </p>
+                    <span>
+                        <a class="btn btn-outline-primary" href="https://arxiv.org/abs/2612.11002" role="button"
+                            style="font-size: 16px;" target="_blank"><i class="ai ai-arxiv" aria-hidden="true" style="color: #b31b1b;"></i>
+                            ArXiv</a>
+                    </span>
+                    <span>
+                        <a class="btn btn-outline-primary" href='resources/supp.pdf' role="button"
+                            style="font-size: 16px;"><i class="fas fa-file-pdf"></i> Supplementary Material
+                        </a>
+                    </span>
+                    <span>
+                        <a class="btn btn-outline-primary" href='https://github.com/hilamanor/InspirationSliders' role="button"
+                            style="font-size: 16px;"><i class="fab fa-github" style="color: black;"></i> Code
+                        </a>
+                    </span>
+                </div>
+            </div>
+        </section>
+        <section aria-label="Citation">
+            <!-- BibTeX -->
+            <div class="mt-2" id="bibtex">
+                <h4 class="mb-2">
+                    <b>BibTeX</b>
+                </h4>
+                <pre
+                    class="command-copy"><div class="container"><div class="row"><div class="col" id="citation">@article{manor2026inspiration,
+    title={Inspiration Sliders: Exploring Inspiration with Training-Free Image Editing},
+    author={Manor, Hila and Kleiner, Matan and Michaeli, Tomer},
+    journal={arXiv preprint arXiv:2612.11002},
+    year={2026}
+}</div><div class="col text-end"><button class="btn btn-light" id="bibtex-btn" onclick="copyBib()" type="button"><i class="fa-regular fa-copy"></i></button></div></div></div></pre>
+            </div>
+            <!-- End BibTeX -->
+
+        </section>
+        <hr>
+
+        <!-- acknowledgement -->
+        <section class="mt-4" aria-label="Acknowledgements">
+            <div class="text-center">
+                <h3>Acknowledgements</h3>
+            </div>
+            <p style="font-size: 11pt;">
+                <div class="text-center">
+                    Code for the original template can be found <a target="_blank"
+                        rel="noopener noreferrer"
+                        href="https://github.com/matankleiner/academic-webpage-template/tree/main">here</a>. 
+                    Icons are taken from <a target="_blank" rel="noopener noreferrer"
+                        href="https://fontawesome.com/">font
+                        awesome</a> and from <a target="_blank" rel="noopener noreferrer"
+                        href="https://jpswalsh.github.io/academicons/">Academicons</a>.
+                </div>
+            </p>
+        </section>
+    </main>
+    <script crossorigin="anonymous" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="functionality.js"></script>
+</body>
+
+</html>

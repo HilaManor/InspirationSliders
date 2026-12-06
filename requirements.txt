@@ -1,0 +1,14 @@
+torch==2.13.0
+torchvision==0.28.0
+diffusers==0.39.0
+transformers
+accelerate
+safetensors
+sentencepiece
+Pillow
+numpy
+PyYAML
+huggingface_hub
+requests
+gradio==6.32.0
+spaces

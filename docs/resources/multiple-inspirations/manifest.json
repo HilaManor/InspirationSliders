@@ -1,0 +1,1045 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "single-11",
+      "coupled": false,
+      "branches": [
+        {
+          "id": "example_11",
+          "color": "#729fc2",
+          "landmarks": [
+            {
+              "name": "Taj Mahal",
+              "city": "Agra, India",
+              "lat": 27.1751,
+              "lon": 78.0421
+            },
+            {
+              "name": "Saint Basil\u2019s Cathedral",
+              "city": "Moscow, Russia",
+              "lat": 55.7525,
+              "lon": 37.6231
+            },
+            {
+              "name": "Sydney Opera House",
+              "city": "Sydney, Australia",
+              "lat": -33.8568,
+              "lon": 151.2153
+            }
+          ],
+          "alpha1": 0.9375,
+          "alpha2": 1.0,
+          "legs": [
+            [
+              {
+                "src": "resources/multiple-inspirations/image-000.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-001.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-002.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-003.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-004.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-005.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-006.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-007.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-008.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-009.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-010.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-011.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-012.jpg",
+                "alpha": 0.9375
+              }
+            ],
+            [
+              {
+                "src": "resources/multiple-inspirations/image-012.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-013.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-014.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-015.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-016.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-017.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-018.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-019.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-020.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-021.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-022.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-023.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-024.jpg",
+                "alpha": 0.9375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-025.jpg",
+                "alpha": 0.9875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-026.jpg",
+                "alpha": 1.0
+              }
+            ]
+          ],
+          "source": "resources/multiple-inspirations/image-000.jpg",
+          "firstInspiration": "resources/multiple-inspirations/image-027.jpg",
+          "junction": "resources/multiple-inspirations/image-012.jpg",
+          "secondInspiration": "resources/multiple-inspirations/image-028.jpg",
+          "result": "resources/multiple-inspirations/image-026.jpg"
+        }
+      ],
+      "toolbar": [
+        "resources/multiple-inspirations/image-000.jpg",
+        "resources/multiple-inspirations/image-027.jpg",
+        "resources/multiple-inspirations/image-028.jpg"
+      ]
+    },
+    {
+      "id": "single-22",
+      "coupled": false,
+      "branches": [
+        {
+          "id": "example_22",
+          "color": "#729fc2",
+          "landmarks": [
+            {
+              "name": "Sydney Opera House",
+              "city": "Sydney, Australia",
+              "lat": -33.8568,
+              "lon": 151.2153
+            },
+            {
+              "name": "El Castillo \u00b7 Chich\u00e9n Itz\u00e1",
+              "city": "Yucat\u00e1n, Mexico",
+              "lat": 20.6829,
+              "lon": -88.5686
+            },
+            {
+              "name": "Saint Basil\u2019s Cathedral",
+              "city": "Moscow, Russia",
+              "lat": 55.7525,
+              "lon": 37.6231
+            }
+          ],
+          "alpha1": 0.75,
+          "alpha2": 1.0,
+          "legs": [
+            [
+              {
+                "src": "resources/multiple-inspirations/image-028.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-029.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-030.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-031.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-032.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-033.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-034.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-035.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-036.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-037.jpg",
+                "alpha": 0.75
+              }
+            ],
+            [
+              {
+                "src": "resources/multiple-inspirations/image-037.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-038.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-039.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-040.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-041.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-042.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-043.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-044.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-045.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-046.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-047.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-048.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-049.jpg",
+                "alpha": 0.9375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-050.jpg",
+                "alpha": 0.9875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-051.jpg",
+                "alpha": 1.0
+              }
+            ]
+          ],
+          "source": "resources/multiple-inspirations/image-028.jpg",
+          "firstInspiration": "resources/multiple-inspirations/image-052.jpg",
+          "junction": "resources/multiple-inspirations/image-037.jpg",
+          "secondInspiration": "resources/multiple-inspirations/image-027.jpg",
+          "result": "resources/multiple-inspirations/image-051.jpg"
+        }
+      ],
+      "toolbar": [
+        "resources/multiple-inspirations/image-028.jpg",
+        "resources/multiple-inspirations/image-052.jpg",
+        "resources/multiple-inspirations/image-027.jpg"
+      ]
+    },
+    {
+      "id": "single-06",
+      "coupled": false,
+      "branches": [
+        {
+          "id": "example_06",
+          "color": "#729fc2",
+          "landmarks": [
+            {
+              "name": "Lincoln Memorial",
+              "city": "Washington, D.C., USA",
+              "lat": 38.8893,
+              "lon": -77.0502
+            },
+            {
+              "name": "Taj Mahal",
+              "city": "Agra, India",
+              "lat": 27.1751,
+              "lon": 78.0421
+            },
+            {
+              "name": "Sydney Opera House",
+              "city": "Sydney, Australia",
+              "lat": -33.8568,
+              "lon": 151.2153
+            }
+          ],
+          "alpha1": 0.9375,
+          "alpha2": 1.0,
+          "legs": [
+            [
+              {
+                "src": "resources/multiple-inspirations/image-053.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-054.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-055.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-056.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-057.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-058.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-059.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-060.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-061.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-062.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-063.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-064.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-065.jpg",
+                "alpha": 0.9375
+              }
+            ],
+            [
+              {
+                "src": "resources/multiple-inspirations/image-065.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-066.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-067.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-068.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-069.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-070.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-071.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-072.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-073.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-074.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-075.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-076.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-077.jpg",
+                "alpha": 0.9375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-078.jpg",
+                "alpha": 0.9875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-079.jpg",
+                "alpha": 1.0
+              }
+            ]
+          ],
+          "source": "resources/multiple-inspirations/image-053.jpg",
+          "firstInspiration": "resources/multiple-inspirations/image-000.jpg",
+          "junction": "resources/multiple-inspirations/image-065.jpg",
+          "secondInspiration": "resources/multiple-inspirations/image-028.jpg",
+          "result": "resources/multiple-inspirations/image-079.jpg"
+        }
+      ],
+      "toolbar": [
+        "resources/multiple-inspirations/image-053.jpg",
+        "resources/multiple-inspirations/image-000.jpg",
+        "resources/multiple-inspirations/image-028.jpg"
+      ]
+    },
+    {
+      "id": "sydney",
+      "coupled": true,
+      "branches": [
+        {
+          "id": "example_24",
+          "color": "#729fc2",
+          "landmarks": [
+            {
+              "name": "Sydney Opera House",
+              "city": "Sydney, Australia",
+              "lat": -33.8568,
+              "lon": 151.2153
+            },
+            {
+              "name": "Pyramid of Khafre",
+              "city": "Giza, Egypt",
+              "lat": 29.9761,
+              "lon": 31.1308
+            },
+            {
+              "name": "Taj Mahal \u00b7 Great Gate",
+              "city": "Agra, India",
+              "lat": 27.1711,
+              "lon": 78.0421
+            }
+          ],
+          "alpha1": 0.75,
+          "alpha2": 1.0,
+          "legs": [
+            [
+              {
+                "src": "resources/multiple-inspirations/image-028.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-080.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-081.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-082.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-083.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-084.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-085.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-086.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-087.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-088.jpg",
+                "alpha": 0.75
+              }
+            ],
+            [
+              {
+                "src": "resources/multiple-inspirations/image-088.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-089.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-090.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-091.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-092.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-093.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-094.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-095.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-096.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-097.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-098.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-099.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-100.jpg",
+                "alpha": 0.9375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-101.jpg",
+                "alpha": 0.9875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-102.jpg",
+                "alpha": 1.0
+              }
+            ]
+          ],
+          "source": "resources/multiple-inspirations/image-028.jpg",
+          "firstInspiration": "resources/multiple-inspirations/image-103.jpg",
+          "junction": "resources/multiple-inspirations/image-088.jpg",
+          "secondInspiration": "resources/multiple-inspirations/image-104.jpg",
+          "result": "resources/multiple-inspirations/image-102.jpg"
+        },
+        {
+          "id": "example_25",
+          "color": "#7daa95",
+          "landmarks": [
+            {
+              "name": "Sydney Opera House",
+              "city": "Sydney, Australia",
+              "lat": -33.8568,
+              "lon": 151.2153
+            },
+            {
+              "name": "Pyramid of Khafre",
+              "city": "Giza, Egypt",
+              "lat": 29.9761,
+              "lon": 31.1308
+            },
+            {
+              "name": "Lincoln Memorial",
+              "city": "Washington, D.C., USA",
+              "lat": 38.8893,
+              "lon": -77.0502
+            }
+          ],
+          "alpha1": 0.75,
+          "alpha2": 1.0,
+          "legs": [
+            [
+              {
+                "src": "resources/multiple-inspirations/image-028.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-080.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-081.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-082.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-083.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-084.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-085.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-086.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-087.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-088.jpg",
+                "alpha": 0.75
+              }
+            ],
+            [
+              {
+                "src": "resources/multiple-inspirations/image-088.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-105.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-106.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-107.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-108.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-109.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-110.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-111.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-112.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-113.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-114.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-115.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-116.jpg",
+                "alpha": 0.9375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-117.jpg",
+                "alpha": 0.9875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-118.jpg",
+                "alpha": 1.0
+              }
+            ]
+          ],
+          "source": "resources/multiple-inspirations/image-028.jpg",
+          "firstInspiration": "resources/multiple-inspirations/image-103.jpg",
+          "junction": "resources/multiple-inspirations/image-088.jpg",
+          "secondInspiration": "resources/multiple-inspirations/image-053.jpg",
+          "result": "resources/multiple-inspirations/image-118.jpg"
+        }
+      ],
+      "toolbar": [
+        "resources/multiple-inspirations/image-028.jpg",
+        "resources/multiple-inspirations/image-103.jpg",
+        "resources/multiple-inspirations/image-104.jpg",
+        "resources/multiple-inspirations/image-053.jpg"
+      ]
+    },
+    {
+      "id": "paris",
+      "coupled": true,
+      "branches": [
+        {
+          "id": "example_35",
+          "color": "#729fc2",
+          "landmarks": [
+            {
+              "name": "Arc de Triomphe",
+              "city": "Paris, France",
+              "lat": 48.8738,
+              "lon": 2.295
+            },
+            {
+              "name": "Taj Mahal \u00b7 Great Gate",
+              "city": "Agra, India",
+              "lat": 27.1711,
+              "lon": 78.0421
+            },
+            {
+              "name": "Sydney Opera House",
+              "city": "Sydney, Australia",
+              "lat": -33.8568,
+              "lon": 151.2153
+            }
+          ],
+          "alpha1": 0.9375,
+          "alpha2": 1.0,
+          "legs": [
+            [
+              {
+                "src": "resources/multiple-inspirations/image-119.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-120.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-121.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-122.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-123.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-124.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-125.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-126.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-127.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-128.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-129.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-130.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-131.jpg",
+                "alpha": 0.9375
+              }
+            ],
+            [
+              {
+                "src": "resources/multiple-inspirations/image-131.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-132.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-133.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-134.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-135.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-136.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-137.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-138.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-139.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-140.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-141.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-142.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-143.jpg",
+                "alpha": 0.9375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-144.jpg",
+                "alpha": 0.9875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-145.jpg",
+                "alpha": 1.0
+              }
+            ]
+          ],
+          "source": "resources/multiple-inspirations/image-119.jpg",
+          "firstInspiration": "resources/multiple-inspirations/image-104.jpg",
+          "junction": "resources/multiple-inspirations/image-131.jpg",
+          "secondInspiration": "resources/multiple-inspirations/image-028.jpg",
+          "result": "resources/multiple-inspirations/image-145.jpg"
+        },
+        {
+          "id": "example_27",
+          "color": "#7daa95",
+          "landmarks": [
+            {
+              "name": "Arc de Triomphe",
+              "city": "Paris, France",
+              "lat": 48.8738,
+              "lon": 2.295
+            },
+            {
+              "name": "Taj Mahal \u00b7 Great Gate",
+              "city": "Agra, India",
+              "lat": 27.1711,
+              "lon": 78.0421
+            },
+            {
+              "name": "Lincoln Memorial",
+              "city": "Washington, D.C., USA",
+              "lat": 38.8893,
+              "lon": -77.0502
+            }
+          ],
+          "alpha1": 0.9375,
+          "alpha2": 0.625,
+          "legs": [
+            [
+              {
+                "src": "resources/multiple-inspirations/image-119.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-120.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-121.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-122.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-123.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-124.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-125.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-126.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-127.jpg",
+                "alpha": 0.625
+              },
+              {
+                "src": "resources/multiple-inspirations/image-128.jpg",
+                "alpha": 0.75
+              },
+              {
+                "src": "resources/multiple-inspirations/image-129.jpg",
+                "alpha": 0.86
+              },
+              {
+                "src": "resources/multiple-inspirations/image-130.jpg",
+                "alpha": 0.875
+              },
+              {
+                "src": "resources/multiple-inspirations/image-131.jpg",
+                "alpha": 0.9375
+              }
+            ],
+            [
+              {
+                "src": "resources/multiple-inspirations/image-131.jpg",
+                "alpha": 0
+              },
+              {
+                "src": "resources/multiple-inspirations/image-146.jpg",
+                "alpha": 0.125
+              },
+              {
+                "src": "resources/multiple-inspirations/image-147.jpg",
+                "alpha": 0.23
+              },
+              {
+                "src": "resources/multiple-inspirations/image-148.jpg",
+                "alpha": 0.25
+              },
+              {
+                "src": "resources/multiple-inspirations/image-149.jpg",
+                "alpha": 0.375
+              },
+              {
+                "src": "resources/multiple-inspirations/image-150.jpg",
+                "alpha": 0.44
+              },
+              {
+                "src": "resources/multiple-inspirations/image-151.jpg",
+                "alpha": 0.5
+              },
+              {
+                "src": "resources/multiple-inspirations/image-152.jpg",
+                "alpha": 0.6
+              },
+              {
+                "src": "resources/multiple-inspirations/image-153.jpg",
+                "alpha": 0.625
+              }
+            ]
+          ],
+          "source": "resources/multiple-inspirations/image-119.jpg",
+          "firstInspiration": "resources/multiple-inspirations/image-104.jpg",
+          "junction": "resources/multiple-inspirations/image-131.jpg",
+          "secondInspiration": "resources/multiple-inspirations/image-053.jpg",
+          "result": "resources/multiple-inspirations/image-153.jpg"
+        }
+      ],
+      "toolbar": [
+        "resources/multiple-inspirations/image-119.jpg",
+        "resources/multiple-inspirations/image-104.jpg",
+        "resources/multiple-inspirations/image-028.jpg",
+        "resources/multiple-inspirations/image-053.jpg"
+      ]
+    }
+  ]
+}

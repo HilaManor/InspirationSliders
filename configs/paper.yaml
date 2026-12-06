@@ -1,0 +1,2835 @@
+# animals/butterflies: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_1.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_2.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_1.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_3.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_1.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_4.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_1.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_5.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_2.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_1.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_2.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_3.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_2.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_4.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_2.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_5.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_3.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_1.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_3.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_2.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_3.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_4.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_3.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_5.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_4.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_1.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_4.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_2.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_4.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_3.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_4.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_5.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_5.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_1.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_5.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_2.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_5.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_3.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+- src_im: ./datasets/dataset/animals/butterflies/butterfly_5.png
+  insp_im: ./datasets/dataset/animals/butterflies/butterfly_4.png
+  src_prompt: a butterfly
+  insp_prompt: a butterfly
+  src_tar_txt: a butterfly
+  insp_tar_txt: a butterfly
+# animals/cats: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/animals/cats/cat_1.png
+  insp_im: ./datasets/dataset/animals/cats/cat_2.png
+  src_prompt: a cat
+  insp_prompt: a cat
+  src_tar_txt: a cat
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/cats/cat_1.png
+  insp_im: ./datasets/dataset/animals/cats/cheetah.png
+  src_prompt: a cat
+  insp_prompt: a cheetah
+  src_tar_txt: a cat
+  insp_tar_txt: a cheetah
+- src_im: ./datasets/dataset/animals/cats/cat_1.png
+  insp_im: ./datasets/dataset/animals/cats/lion.png
+  src_prompt: a cat
+  insp_prompt: a lion
+  src_tar_txt: a cat
+  insp_tar_txt: a lion
+- src_im: ./datasets/dataset/animals/cats/cat_1.png
+  insp_im: ./datasets/dataset/animals/cats/tiger.png
+  src_prompt: a cat
+  insp_prompt: a tiger
+  src_tar_txt: a cat
+  insp_tar_txt: a tiger
+- src_im: ./datasets/dataset/animals/cats/cat_2.png
+  insp_im: ./datasets/dataset/animals/cats/cat_1.png
+  src_prompt: a cat
+  insp_prompt: a cat
+  src_tar_txt: a cat
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/cats/cat_2.png
+  insp_im: ./datasets/dataset/animals/cats/cheetah.png
+  src_prompt: a cat
+  insp_prompt: a cheetah
+  src_tar_txt: a cat
+  insp_tar_txt: a cheetah
+- src_im: ./datasets/dataset/animals/cats/cat_2.png
+  insp_im: ./datasets/dataset/animals/cats/lion.png
+  src_prompt: a cat
+  insp_prompt: a lion
+  src_tar_txt: a cat
+  insp_tar_txt: a lion
+- src_im: ./datasets/dataset/animals/cats/cat_2.png
+  insp_im: ./datasets/dataset/animals/cats/tiger.png
+  src_prompt: a cat
+  insp_prompt: a tiger
+  src_tar_txt: a cat
+  insp_tar_txt: a tiger
+- src_im: ./datasets/dataset/animals/cats/cheetah.png
+  insp_im: ./datasets/dataset/animals/cats/cat_1.png
+  src_prompt: a cheetah
+  insp_prompt: a cat
+  src_tar_txt: a cheetah
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/cats/cheetah.png
+  insp_im: ./datasets/dataset/animals/cats/cat_2.png
+  src_prompt: a cheetah
+  insp_prompt: a cat
+  src_tar_txt: a cheetah
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/cats/cheetah.png
+  insp_im: ./datasets/dataset/animals/cats/lion.png
+  src_prompt: a cheetah
+  insp_prompt: a lion
+  src_tar_txt: a cheetah
+  insp_tar_txt: a lion
+- src_im: ./datasets/dataset/animals/cats/cheetah.png
+  insp_im: ./datasets/dataset/animals/cats/tiger.png
+  src_prompt: a cheetah
+  insp_prompt: a tiger
+  src_tar_txt: a cheetah
+  insp_tar_txt: a tiger
+- src_im: ./datasets/dataset/animals/cats/lion.png
+  insp_im: ./datasets/dataset/animals/cats/cat_1.png
+  src_prompt: a lion
+  insp_prompt: a cat
+  src_tar_txt: a lion
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/cats/lion.png
+  insp_im: ./datasets/dataset/animals/cats/cat_2.png
+  src_prompt: a lion
+  insp_prompt: a cat
+  src_tar_txt: a lion
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/cats/lion.png
+  insp_im: ./datasets/dataset/animals/cats/cheetah.png
+  src_prompt: a lion
+  insp_prompt: a cheetah
+  src_tar_txt: a lion
+  insp_tar_txt: a cheetah
+- src_im: ./datasets/dataset/animals/cats/lion.png
+  insp_im: ./datasets/dataset/animals/cats/tiger.png
+  src_prompt: a lion
+  insp_prompt: a tiger
+  src_tar_txt: a lion
+  insp_tar_txt: a tiger
+- src_im: ./datasets/dataset/animals/cats/tiger.png
+  insp_im: ./datasets/dataset/animals/cats/cat_1.png
+  src_prompt: a tiger
+  insp_prompt: a cat
+  src_tar_txt: a tiger
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/cats/tiger.png
+  insp_im: ./datasets/dataset/animals/cats/cat_2.png
+  src_prompt: a tiger
+  insp_prompt: a cat
+  src_tar_txt: a tiger
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/cats/tiger.png
+  insp_im: ./datasets/dataset/animals/cats/cheetah.png
+  src_prompt: a tiger
+  insp_prompt: a cheetah
+  src_tar_txt: a tiger
+  insp_tar_txt: a cheetah
+- src_im: ./datasets/dataset/animals/cats/tiger.png
+  insp_im: ./datasets/dataset/animals/cats/lion.png
+  src_prompt: a tiger
+  insp_prompt: a lion
+  src_tar_txt: a tiger
+  insp_tar_txt: a lion
+# animals/dogs: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/animals/dogs/dog_1.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_2.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_1.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_3.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_1.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_4.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_1.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_5.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_2.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_1.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_2.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_3.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_2.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_4.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_2.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_5.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_3.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_1.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_3.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_2.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_3.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_4.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_3.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_5.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_4.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_1.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_4.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_2.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_4.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_3.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_4.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_5.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_5.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_1.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_5.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_2.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_5.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_3.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+- src_im: ./datasets/dataset/animals/dogs/dog_5.png
+  insp_im: ./datasets/dataset/animals/dogs/dog_4.png
+  src_prompt: a dog
+  insp_prompt: a dog
+  src_tar_txt: a dog
+  insp_tar_txt: a dog
+# animals/fish: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/animals/fish/fish_1.png
+  insp_im: ./datasets/dataset/animals/fish/fish_2.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_1.png
+  insp_im: ./datasets/dataset/animals/fish/fish_3.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_1.png
+  insp_im: ./datasets/dataset/animals/fish/fish_4.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_1.png
+  insp_im: ./datasets/dataset/animals/fish/fish_5.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_2.png
+  insp_im: ./datasets/dataset/animals/fish/fish_1.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_2.png
+  insp_im: ./datasets/dataset/animals/fish/fish_3.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_2.png
+  insp_im: ./datasets/dataset/animals/fish/fish_4.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_2.png
+  insp_im: ./datasets/dataset/animals/fish/fish_5.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_3.png
+  insp_im: ./datasets/dataset/animals/fish/fish_1.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_3.png
+  insp_im: ./datasets/dataset/animals/fish/fish_2.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_3.png
+  insp_im: ./datasets/dataset/animals/fish/fish_4.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_3.png
+  insp_im: ./datasets/dataset/animals/fish/fish_5.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_4.png
+  insp_im: ./datasets/dataset/animals/fish/fish_1.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_4.png
+  insp_im: ./datasets/dataset/animals/fish/fish_2.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_4.png
+  insp_im: ./datasets/dataset/animals/fish/fish_3.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_4.png
+  insp_im: ./datasets/dataset/animals/fish/fish_5.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_5.png
+  insp_im: ./datasets/dataset/animals/fish/fish_1.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_5.png
+  insp_im: ./datasets/dataset/animals/fish/fish_2.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_5.png
+  insp_im: ./datasets/dataset/animals/fish/fish_3.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+- src_im: ./datasets/dataset/animals/fish/fish_5.png
+  insp_im: ./datasets/dataset/animals/fish/fish_4.png
+  src_prompt: a fish
+  insp_prompt: a fish
+  src_tar_txt: a fish
+  insp_tar_txt: a fish
+# animals/herbivores: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/animals/herbivores/deer.png
+  insp_im: ./datasets/dataset/animals/herbivores/donkey.png
+  src_prompt: a deer
+  insp_prompt: a donkey
+  src_tar_txt: a deer
+  insp_tar_txt: a donkey
+- src_im: ./datasets/dataset/animals/herbivores/deer.png
+  insp_im: ./datasets/dataset/animals/herbivores/horse.png
+  src_prompt: a deer
+  insp_prompt: a horse
+  src_tar_txt: a deer
+  insp_tar_txt: a horse
+- src_im: ./datasets/dataset/animals/herbivores/deer.png
+  insp_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  src_prompt: a deer
+  insp_prompt: a reindeer
+  src_tar_txt: a deer
+  insp_tar_txt: a reindeer
+- src_im: ./datasets/dataset/animals/herbivores/deer.png
+  insp_im: ./datasets/dataset/animals/herbivores/zebra.png
+  src_prompt: a deer
+  insp_prompt: a zebra
+  src_tar_txt: a deer
+  insp_tar_txt: a zebra
+- src_im: ./datasets/dataset/animals/herbivores/donkey.png
+  insp_im: ./datasets/dataset/animals/herbivores/deer.png
+  src_prompt: a donkey
+  insp_prompt: a deer
+  src_tar_txt: a donkey
+  insp_tar_txt: a deer
+- src_im: ./datasets/dataset/animals/herbivores/donkey.png
+  insp_im: ./datasets/dataset/animals/herbivores/horse.png
+  src_prompt: a donkey
+  insp_prompt: a horse
+  src_tar_txt: a donkey
+  insp_tar_txt: a horse
+- src_im: ./datasets/dataset/animals/herbivores/donkey.png
+  insp_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  src_prompt: a donkey
+  insp_prompt: a reindeer
+  src_tar_txt: a donkey
+  insp_tar_txt: a reindeer
+- src_im: ./datasets/dataset/animals/herbivores/donkey.png
+  insp_im: ./datasets/dataset/animals/herbivores/zebra.png
+  src_prompt: a donkey
+  insp_prompt: a zebra
+  src_tar_txt: a donkey
+  insp_tar_txt: a zebra
+- src_im: ./datasets/dataset/animals/herbivores/horse.png
+  insp_im: ./datasets/dataset/animals/herbivores/deer.png
+  src_prompt: a horse
+  insp_prompt: a deer
+  src_tar_txt: a horse
+  insp_tar_txt: a deer
+- src_im: ./datasets/dataset/animals/herbivores/horse.png
+  insp_im: ./datasets/dataset/animals/herbivores/donkey.png
+  src_prompt: a horse
+  insp_prompt: a donkey
+  src_tar_txt: a horse
+  insp_tar_txt: a donkey
+- src_im: ./datasets/dataset/animals/herbivores/horse.png
+  insp_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  src_prompt: a horse
+  insp_prompt: a reindeer
+  src_tar_txt: a horse
+  insp_tar_txt: a reindeer
+- src_im: ./datasets/dataset/animals/herbivores/horse.png
+  insp_im: ./datasets/dataset/animals/herbivores/zebra.png
+  src_prompt: a horse
+  insp_prompt: a zebra
+  src_tar_txt: a horse
+  insp_tar_txt: a zebra
+- src_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  insp_im: ./datasets/dataset/animals/herbivores/deer.png
+  src_prompt: a reindeer
+  insp_prompt: a deer
+  src_tar_txt: a reindeer
+  insp_tar_txt: a deer
+- src_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  insp_im: ./datasets/dataset/animals/herbivores/donkey.png
+  src_prompt: a reindeer
+  insp_prompt: a donkey
+  src_tar_txt: a reindeer
+  insp_tar_txt: a donkey
+- src_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  insp_im: ./datasets/dataset/animals/herbivores/horse.png
+  src_prompt: a reindeer
+  insp_prompt: a horse
+  src_tar_txt: a reindeer
+  insp_tar_txt: a horse
+- src_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  insp_im: ./datasets/dataset/animals/herbivores/zebra.png
+  src_prompt: a reindeer
+  insp_prompt: a zebra
+  src_tar_txt: a reindeer
+  insp_tar_txt: a zebra
+- src_im: ./datasets/dataset/animals/herbivores/zebra.png
+  insp_im: ./datasets/dataset/animals/herbivores/deer.png
+  src_prompt: a zebra
+  insp_prompt: a deer
+  src_tar_txt: a zebra
+  insp_tar_txt: a deer
+- src_im: ./datasets/dataset/animals/herbivores/zebra.png
+  insp_im: ./datasets/dataset/animals/herbivores/donkey.png
+  src_prompt: a zebra
+  insp_prompt: a donkey
+  src_tar_txt: a zebra
+  insp_tar_txt: a donkey
+- src_im: ./datasets/dataset/animals/herbivores/zebra.png
+  insp_im: ./datasets/dataset/animals/herbivores/horse.png
+  src_prompt: a zebra
+  insp_prompt: a horse
+  src_tar_txt: a zebra
+  insp_tar_txt: a horse
+- src_im: ./datasets/dataset/animals/herbivores/zebra.png
+  insp_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  src_prompt: a zebra
+  insp_prompt: a reindeer
+  src_tar_txt: a zebra
+  insp_tar_txt: a reindeer
+# animals/cats_herbivores: 10 images, 50 directed cross-category pairs
+- src_im: ./datasets/dataset/animals/cats/cat_1.png
+  insp_im: ./datasets/dataset/animals/herbivores/deer.png
+  src_prompt: a cat
+  insp_prompt: a deer
+  src_tar_txt: a cat
+  insp_tar_txt: a deer
+- src_im: ./datasets/dataset/animals/cats/cat_1.png
+  insp_im: ./datasets/dataset/animals/herbivores/donkey.png
+  src_prompt: a cat
+  insp_prompt: a donkey
+  src_tar_txt: a cat
+  insp_tar_txt: a donkey
+- src_im: ./datasets/dataset/animals/cats/cat_1.png
+  insp_im: ./datasets/dataset/animals/herbivores/horse.png
+  src_prompt: a cat
+  insp_prompt: a horse
+  src_tar_txt: a cat
+  insp_tar_txt: a horse
+- src_im: ./datasets/dataset/animals/cats/cat_1.png
+  insp_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  src_prompt: a cat
+  insp_prompt: a reindeer
+  src_tar_txt: a cat
+  insp_tar_txt: a reindeer
+- src_im: ./datasets/dataset/animals/cats/cat_1.png
+  insp_im: ./datasets/dataset/animals/herbivores/zebra.png
+  src_prompt: a cat
+  insp_prompt: a zebra
+  src_tar_txt: a cat
+  insp_tar_txt: a zebra
+- src_im: ./datasets/dataset/animals/cats/cat_2.png
+  insp_im: ./datasets/dataset/animals/herbivores/deer.png
+  src_prompt: a cat
+  insp_prompt: a deer
+  src_tar_txt: a cat
+  insp_tar_txt: a deer
+- src_im: ./datasets/dataset/animals/cats/cat_2.png
+  insp_im: ./datasets/dataset/animals/herbivores/donkey.png
+  src_prompt: a cat
+  insp_prompt: a donkey
+  src_tar_txt: a cat
+  insp_tar_txt: a donkey
+- src_im: ./datasets/dataset/animals/cats/cat_2.png
+  insp_im: ./datasets/dataset/animals/herbivores/horse.png
+  src_prompt: a cat
+  insp_prompt: a horse
+  src_tar_txt: a cat
+  insp_tar_txt: a horse
+- src_im: ./datasets/dataset/animals/cats/cat_2.png
+  insp_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  src_prompt: a cat
+  insp_prompt: a reindeer
+  src_tar_txt: a cat
+  insp_tar_txt: a reindeer
+- src_im: ./datasets/dataset/animals/cats/cat_2.png
+  insp_im: ./datasets/dataset/animals/herbivores/zebra.png
+  src_prompt: a cat
+  insp_prompt: a zebra
+  src_tar_txt: a cat
+  insp_tar_txt: a zebra
+- src_im: ./datasets/dataset/animals/cats/cheetah.png
+  insp_im: ./datasets/dataset/animals/herbivores/deer.png
+  src_prompt: a cheetah
+  insp_prompt: a deer
+  src_tar_txt: a cheetah
+  insp_tar_txt: a deer
+- src_im: ./datasets/dataset/animals/cats/cheetah.png
+  insp_im: ./datasets/dataset/animals/herbivores/donkey.png
+  src_prompt: a cheetah
+  insp_prompt: a donkey
+  src_tar_txt: a cheetah
+  insp_tar_txt: a donkey
+- src_im: ./datasets/dataset/animals/cats/cheetah.png
+  insp_im: ./datasets/dataset/animals/herbivores/horse.png
+  src_prompt: a cheetah
+  insp_prompt: a horse
+  src_tar_txt: a cheetah
+  insp_tar_txt: a horse
+- src_im: ./datasets/dataset/animals/cats/cheetah.png
+  insp_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  src_prompt: a cheetah
+  insp_prompt: a reindeer
+  src_tar_txt: a cheetah
+  insp_tar_txt: a reindeer
+- src_im: ./datasets/dataset/animals/cats/cheetah.png
+  insp_im: ./datasets/dataset/animals/herbivores/zebra.png
+  src_prompt: a cheetah
+  insp_prompt: a zebra
+  src_tar_txt: a cheetah
+  insp_tar_txt: a zebra
+- src_im: ./datasets/dataset/animals/herbivores/deer.png
+  insp_im: ./datasets/dataset/animals/cats/cat_1.png
+  src_prompt: a deer
+  insp_prompt: a cat
+  src_tar_txt: a deer
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/deer.png
+  insp_im: ./datasets/dataset/animals/cats/cat_2.png
+  src_prompt: a deer
+  insp_prompt: a cat
+  src_tar_txt: a deer
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/deer.png
+  insp_im: ./datasets/dataset/animals/cats/cheetah.png
+  src_prompt: a deer
+  insp_prompt: a cheetah
+  src_tar_txt: a deer
+  insp_tar_txt: a cheetah
+- src_im: ./datasets/dataset/animals/herbivores/deer.png
+  insp_im: ./datasets/dataset/animals/cats/lion.png
+  src_prompt: a deer
+  insp_prompt: a lion
+  src_tar_txt: a deer
+  insp_tar_txt: a lion
+- src_im: ./datasets/dataset/animals/herbivores/deer.png
+  insp_im: ./datasets/dataset/animals/cats/tiger.png
+  src_prompt: a deer
+  insp_prompt: a tiger
+  src_tar_txt: a deer
+  insp_tar_txt: a tiger
+- src_im: ./datasets/dataset/animals/herbivores/donkey.png
+  insp_im: ./datasets/dataset/animals/cats/cat_1.png
+  src_prompt: a donkey
+  insp_prompt: a cat
+  src_tar_txt: a donkey
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/donkey.png
+  insp_im: ./datasets/dataset/animals/cats/cat_2.png
+  src_prompt: a donkey
+  insp_prompt: a cat
+  src_tar_txt: a donkey
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/donkey.png
+  insp_im: ./datasets/dataset/animals/cats/cheetah.png
+  src_prompt: a donkey
+  insp_prompt: a cheetah
+  src_tar_txt: a donkey
+  insp_tar_txt: a cheetah
+- src_im: ./datasets/dataset/animals/herbivores/donkey.png
+  insp_im: ./datasets/dataset/animals/cats/lion.png
+  src_prompt: a donkey
+  insp_prompt: a lion
+  src_tar_txt: a donkey
+  insp_tar_txt: a lion
+- src_im: ./datasets/dataset/animals/herbivores/donkey.png
+  insp_im: ./datasets/dataset/animals/cats/tiger.png
+  src_prompt: a donkey
+  insp_prompt: a tiger
+  src_tar_txt: a donkey
+  insp_tar_txt: a tiger
+- src_im: ./datasets/dataset/animals/herbivores/horse.png
+  insp_im: ./datasets/dataset/animals/cats/cat_1.png
+  src_prompt: a horse
+  insp_prompt: a cat
+  src_tar_txt: a horse
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/horse.png
+  insp_im: ./datasets/dataset/animals/cats/cat_2.png
+  src_prompt: a horse
+  insp_prompt: a cat
+  src_tar_txt: a horse
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/horse.png
+  insp_im: ./datasets/dataset/animals/cats/cheetah.png
+  src_prompt: a horse
+  insp_prompt: a cheetah
+  src_tar_txt: a horse
+  insp_tar_txt: a cheetah
+- src_im: ./datasets/dataset/animals/herbivores/horse.png
+  insp_im: ./datasets/dataset/animals/cats/lion.png
+  src_prompt: a horse
+  insp_prompt: a lion
+  src_tar_txt: a horse
+  insp_tar_txt: a lion
+- src_im: ./datasets/dataset/animals/herbivores/horse.png
+  insp_im: ./datasets/dataset/animals/cats/tiger.png
+  src_prompt: a horse
+  insp_prompt: a tiger
+  src_tar_txt: a horse
+  insp_tar_txt: a tiger
+- src_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  insp_im: ./datasets/dataset/animals/cats/cat_1.png
+  src_prompt: a reindeer
+  insp_prompt: a cat
+  src_tar_txt: a reindeer
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  insp_im: ./datasets/dataset/animals/cats/cat_2.png
+  src_prompt: a reindeer
+  insp_prompt: a cat
+  src_tar_txt: a reindeer
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  insp_im: ./datasets/dataset/animals/cats/cheetah.png
+  src_prompt: a reindeer
+  insp_prompt: a cheetah
+  src_tar_txt: a reindeer
+  insp_tar_txt: a cheetah
+- src_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  insp_im: ./datasets/dataset/animals/cats/lion.png
+  src_prompt: a reindeer
+  insp_prompt: a lion
+  src_tar_txt: a reindeer
+  insp_tar_txt: a lion
+- src_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  insp_im: ./datasets/dataset/animals/cats/tiger.png
+  src_prompt: a reindeer
+  insp_prompt: a tiger
+  src_tar_txt: a reindeer
+  insp_tar_txt: a tiger
+- src_im: ./datasets/dataset/animals/cats/lion.png
+  insp_im: ./datasets/dataset/animals/herbivores/deer.png
+  src_prompt: a lion
+  insp_prompt: a deer
+  src_tar_txt: a lion
+  insp_tar_txt: a deer
+- src_im: ./datasets/dataset/animals/cats/lion.png
+  insp_im: ./datasets/dataset/animals/herbivores/donkey.png
+  src_prompt: a lion
+  insp_prompt: a donkey
+  src_tar_txt: a lion
+  insp_tar_txt: a donkey
+- src_im: ./datasets/dataset/animals/cats/lion.png
+  insp_im: ./datasets/dataset/animals/herbivores/horse.png
+  src_prompt: a lion
+  insp_prompt: a horse
+  src_tar_txt: a lion
+  insp_tar_txt: a horse
+- src_im: ./datasets/dataset/animals/cats/lion.png
+  insp_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  src_prompt: a lion
+  insp_prompt: a reindeer
+  src_tar_txt: a lion
+  insp_tar_txt: a reindeer
+- src_im: ./datasets/dataset/animals/cats/lion.png
+  insp_im: ./datasets/dataset/animals/herbivores/zebra.png
+  src_prompt: a lion
+  insp_prompt: a zebra
+  src_tar_txt: a lion
+  insp_tar_txt: a zebra
+- src_im: ./datasets/dataset/animals/cats/tiger.png
+  insp_im: ./datasets/dataset/animals/herbivores/deer.png
+  src_prompt: a tiger
+  insp_prompt: a deer
+  src_tar_txt: a tiger
+  insp_tar_txt: a deer
+- src_im: ./datasets/dataset/animals/cats/tiger.png
+  insp_im: ./datasets/dataset/animals/herbivores/donkey.png
+  src_prompt: a tiger
+  insp_prompt: a donkey
+  src_tar_txt: a tiger
+  insp_tar_txt: a donkey
+- src_im: ./datasets/dataset/animals/cats/tiger.png
+  insp_im: ./datasets/dataset/animals/herbivores/horse.png
+  src_prompt: a tiger
+  insp_prompt: a horse
+  src_tar_txt: a tiger
+  insp_tar_txt: a horse
+- src_im: ./datasets/dataset/animals/cats/tiger.png
+  insp_im: ./datasets/dataset/animals/herbivores/reindeer.png
+  src_prompt: a tiger
+  insp_prompt: a reindeer
+  src_tar_txt: a tiger
+  insp_tar_txt: a reindeer
+- src_im: ./datasets/dataset/animals/cats/tiger.png
+  insp_im: ./datasets/dataset/animals/herbivores/zebra.png
+  src_prompt: a tiger
+  insp_prompt: a zebra
+  src_tar_txt: a tiger
+  insp_tar_txt: a zebra
+- src_im: ./datasets/dataset/animals/herbivores/zebra.png
+  insp_im: ./datasets/dataset/animals/cats/cat_1.png
+  src_prompt: a zebra
+  insp_prompt: a cat
+  src_tar_txt: a zebra
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/zebra.png
+  insp_im: ./datasets/dataset/animals/cats/cat_2.png
+  src_prompt: a zebra
+  insp_prompt: a cat
+  src_tar_txt: a zebra
+  insp_tar_txt: a cat
+- src_im: ./datasets/dataset/animals/herbivores/zebra.png
+  insp_im: ./datasets/dataset/animals/cats/cheetah.png
+  src_prompt: a zebra
+  insp_prompt: a cheetah
+  src_tar_txt: a zebra
+  insp_tar_txt: a cheetah
+- src_im: ./datasets/dataset/animals/herbivores/zebra.png
+  insp_im: ./datasets/dataset/animals/cats/lion.png
+  src_prompt: a zebra
+  insp_prompt: a lion
+  src_tar_txt: a zebra
+  insp_tar_txt: a lion
+- src_im: ./datasets/dataset/animals/herbivores/zebra.png
+  insp_im: ./datasets/dataset/animals/cats/tiger.png
+  src_prompt: a zebra
+  insp_prompt: a tiger
+  src_tar_txt: a zebra
+  insp_tar_txt: a tiger
+# buildings: 10 images, 90 directed pairs
+- src_im: ./datasets/dataset/buildings/building_1.png
+  insp_im: ./datasets/dataset/buildings/building_2.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_1.png
+  insp_im: ./datasets/dataset/buildings/building_3.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_1.png
+  insp_im: ./datasets/dataset/buildings/building_4.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_1.png
+  insp_im: ./datasets/dataset/buildings/building_5.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_1.png
+  insp_im: ./datasets/dataset/buildings/building_6.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_1.png
+  insp_im: ./datasets/dataset/buildings/building_7.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_1.png
+  insp_im: ./datasets/dataset/buildings/building_8.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_1.png
+  insp_im: ./datasets/dataset/buildings/pyramid_1.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_1.png
+  insp_im: ./datasets/dataset/buildings/pyramid_2.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_2.png
+  insp_im: ./datasets/dataset/buildings/building_1.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_2.png
+  insp_im: ./datasets/dataset/buildings/building_3.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_2.png
+  insp_im: ./datasets/dataset/buildings/building_4.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_2.png
+  insp_im: ./datasets/dataset/buildings/building_5.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_2.png
+  insp_im: ./datasets/dataset/buildings/building_6.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_2.png
+  insp_im: ./datasets/dataset/buildings/building_7.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_2.png
+  insp_im: ./datasets/dataset/buildings/building_8.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_2.png
+  insp_im: ./datasets/dataset/buildings/pyramid_1.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_2.png
+  insp_im: ./datasets/dataset/buildings/pyramid_2.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_3.png
+  insp_im: ./datasets/dataset/buildings/building_1.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_3.png
+  insp_im: ./datasets/dataset/buildings/building_2.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_3.png
+  insp_im: ./datasets/dataset/buildings/building_4.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_3.png
+  insp_im: ./datasets/dataset/buildings/building_5.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_3.png
+  insp_im: ./datasets/dataset/buildings/building_6.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_3.png
+  insp_im: ./datasets/dataset/buildings/building_7.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_3.png
+  insp_im: ./datasets/dataset/buildings/building_8.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_3.png
+  insp_im: ./datasets/dataset/buildings/pyramid_1.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_3.png
+  insp_im: ./datasets/dataset/buildings/pyramid_2.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_4.png
+  insp_im: ./datasets/dataset/buildings/building_1.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_4.png
+  insp_im: ./datasets/dataset/buildings/building_2.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_4.png
+  insp_im: ./datasets/dataset/buildings/building_3.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_4.png
+  insp_im: ./datasets/dataset/buildings/building_5.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_4.png
+  insp_im: ./datasets/dataset/buildings/building_6.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_4.png
+  insp_im: ./datasets/dataset/buildings/building_7.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_4.png
+  insp_im: ./datasets/dataset/buildings/building_8.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_4.png
+  insp_im: ./datasets/dataset/buildings/pyramid_1.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_4.png
+  insp_im: ./datasets/dataset/buildings/pyramid_2.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_5.png
+  insp_im: ./datasets/dataset/buildings/building_1.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_5.png
+  insp_im: ./datasets/dataset/buildings/building_2.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_5.png
+  insp_im: ./datasets/dataset/buildings/building_3.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_5.png
+  insp_im: ./datasets/dataset/buildings/building_4.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_5.png
+  insp_im: ./datasets/dataset/buildings/building_6.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_5.png
+  insp_im: ./datasets/dataset/buildings/building_7.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_5.png
+  insp_im: ./datasets/dataset/buildings/building_8.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_5.png
+  insp_im: ./datasets/dataset/buildings/pyramid_1.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_5.png
+  insp_im: ./datasets/dataset/buildings/pyramid_2.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_6.png
+  insp_im: ./datasets/dataset/buildings/building_1.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_6.png
+  insp_im: ./datasets/dataset/buildings/building_2.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_6.png
+  insp_im: ./datasets/dataset/buildings/building_3.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_6.png
+  insp_im: ./datasets/dataset/buildings/building_4.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_6.png
+  insp_im: ./datasets/dataset/buildings/building_5.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_6.png
+  insp_im: ./datasets/dataset/buildings/building_7.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_6.png
+  insp_im: ./datasets/dataset/buildings/building_8.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_6.png
+  insp_im: ./datasets/dataset/buildings/pyramid_1.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_6.png
+  insp_im: ./datasets/dataset/buildings/pyramid_2.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_7.png
+  insp_im: ./datasets/dataset/buildings/building_1.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_7.png
+  insp_im: ./datasets/dataset/buildings/building_2.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_7.png
+  insp_im: ./datasets/dataset/buildings/building_3.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_7.png
+  insp_im: ./datasets/dataset/buildings/building_4.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_7.png
+  insp_im: ./datasets/dataset/buildings/building_5.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_7.png
+  insp_im: ./datasets/dataset/buildings/building_6.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_7.png
+  insp_im: ./datasets/dataset/buildings/building_8.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_7.png
+  insp_im: ./datasets/dataset/buildings/pyramid_1.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_7.png
+  insp_im: ./datasets/dataset/buildings/pyramid_2.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_8.png
+  insp_im: ./datasets/dataset/buildings/building_1.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_8.png
+  insp_im: ./datasets/dataset/buildings/building_2.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_8.png
+  insp_im: ./datasets/dataset/buildings/building_3.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_8.png
+  insp_im: ./datasets/dataset/buildings/building_4.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_8.png
+  insp_im: ./datasets/dataset/buildings/building_5.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_8.png
+  insp_im: ./datasets/dataset/buildings/building_6.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_8.png
+  insp_im: ./datasets/dataset/buildings/building_7.png
+  src_prompt: a building
+  insp_prompt: a building
+  src_tar_txt: a building
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/building_8.png
+  insp_im: ./datasets/dataset/buildings/pyramid_1.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/building_8.png
+  insp_im: ./datasets/dataset/buildings/pyramid_2.png
+  src_prompt: a building
+  insp_prompt: a pyramid
+  src_tar_txt: a building
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/pyramid_1.png
+  insp_im: ./datasets/dataset/buildings/building_1.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_1.png
+  insp_im: ./datasets/dataset/buildings/building_2.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_1.png
+  insp_im: ./datasets/dataset/buildings/building_3.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_1.png
+  insp_im: ./datasets/dataset/buildings/building_4.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_1.png
+  insp_im: ./datasets/dataset/buildings/building_5.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_1.png
+  insp_im: ./datasets/dataset/buildings/building_6.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_1.png
+  insp_im: ./datasets/dataset/buildings/building_7.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_1.png
+  insp_im: ./datasets/dataset/buildings/building_8.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_1.png
+  insp_im: ./datasets/dataset/buildings/pyramid_2.png
+  src_prompt: a pyramid
+  insp_prompt: a pyramid
+  src_tar_txt: a pyramid
+  insp_tar_txt: a pyramid
+- src_im: ./datasets/dataset/buildings/pyramid_2.png
+  insp_im: ./datasets/dataset/buildings/building_1.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_2.png
+  insp_im: ./datasets/dataset/buildings/building_2.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_2.png
+  insp_im: ./datasets/dataset/buildings/building_3.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_2.png
+  insp_im: ./datasets/dataset/buildings/building_4.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_2.png
+  insp_im: ./datasets/dataset/buildings/building_5.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_2.png
+  insp_im: ./datasets/dataset/buildings/building_6.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_2.png
+  insp_im: ./datasets/dataset/buildings/building_7.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_2.png
+  insp_im: ./datasets/dataset/buildings/building_8.png
+  src_prompt: a pyramid
+  insp_prompt: a building
+  src_tar_txt: a pyramid
+  insp_tar_txt: a building
+- src_im: ./datasets/dataset/buildings/pyramid_2.png
+  insp_im: ./datasets/dataset/buildings/pyramid_1.png
+  src_prompt: a pyramid
+  insp_prompt: a pyramid
+  src_tar_txt: a pyramid
+  insp_tar_txt: a pyramid
+# flowers: 10 images, 90 directed pairs
+- src_im: ./datasets/dataset/flowers/flower_1.png
+  insp_im: ./datasets/dataset/flowers/flower_2.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_1.png
+  insp_im: ./datasets/dataset/flowers/flower_3.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_1.png
+  insp_im: ./datasets/dataset/flowers/flower_4.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_1.png
+  insp_im: ./datasets/dataset/flowers/flower_5.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_1.png
+  insp_im: ./datasets/dataset/flowers/flower_6.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_1.png
+  insp_im: ./datasets/dataset/flowers/flower_7.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_1.png
+  insp_im: ./datasets/dataset/flowers/flower_8.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_1.png
+  insp_im: ./datasets/dataset/flowers/flower_9.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_1.png
+  insp_im: ./datasets/dataset/flowers/flower_10.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_2.png
+  insp_im: ./datasets/dataset/flowers/flower_1.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_2.png
+  insp_im: ./datasets/dataset/flowers/flower_3.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_2.png
+  insp_im: ./datasets/dataset/flowers/flower_4.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_2.png
+  insp_im: ./datasets/dataset/flowers/flower_5.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_2.png
+  insp_im: ./datasets/dataset/flowers/flower_6.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_2.png
+  insp_im: ./datasets/dataset/flowers/flower_7.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_2.png
+  insp_im: ./datasets/dataset/flowers/flower_8.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_2.png
+  insp_im: ./datasets/dataset/flowers/flower_9.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_2.png
+  insp_im: ./datasets/dataset/flowers/flower_10.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_3.png
+  insp_im: ./datasets/dataset/flowers/flower_1.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_3.png
+  insp_im: ./datasets/dataset/flowers/flower_2.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_3.png
+  insp_im: ./datasets/dataset/flowers/flower_4.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_3.png
+  insp_im: ./datasets/dataset/flowers/flower_5.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_3.png
+  insp_im: ./datasets/dataset/flowers/flower_6.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_3.png
+  insp_im: ./datasets/dataset/flowers/flower_7.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_3.png
+  insp_im: ./datasets/dataset/flowers/flower_8.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_3.png
+  insp_im: ./datasets/dataset/flowers/flower_9.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_3.png
+  insp_im: ./datasets/dataset/flowers/flower_10.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_4.png
+  insp_im: ./datasets/dataset/flowers/flower_1.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_4.png
+  insp_im: ./datasets/dataset/flowers/flower_2.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_4.png
+  insp_im: ./datasets/dataset/flowers/flower_3.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_4.png
+  insp_im: ./datasets/dataset/flowers/flower_5.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_4.png
+  insp_im: ./datasets/dataset/flowers/flower_6.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_4.png
+  insp_im: ./datasets/dataset/flowers/flower_7.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_4.png
+  insp_im: ./datasets/dataset/flowers/flower_8.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_4.png
+  insp_im: ./datasets/dataset/flowers/flower_9.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_4.png
+  insp_im: ./datasets/dataset/flowers/flower_10.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_5.png
+  insp_im: ./datasets/dataset/flowers/flower_1.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_5.png
+  insp_im: ./datasets/dataset/flowers/flower_2.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_5.png
+  insp_im: ./datasets/dataset/flowers/flower_3.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_5.png
+  insp_im: ./datasets/dataset/flowers/flower_4.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_5.png
+  insp_im: ./datasets/dataset/flowers/flower_6.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_5.png
+  insp_im: ./datasets/dataset/flowers/flower_7.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_5.png
+  insp_im: ./datasets/dataset/flowers/flower_8.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_5.png
+  insp_im: ./datasets/dataset/flowers/flower_9.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_5.png
+  insp_im: ./datasets/dataset/flowers/flower_10.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_6.png
+  insp_im: ./datasets/dataset/flowers/flower_1.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_6.png
+  insp_im: ./datasets/dataset/flowers/flower_2.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_6.png
+  insp_im: ./datasets/dataset/flowers/flower_3.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_6.png
+  insp_im: ./datasets/dataset/flowers/flower_4.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_6.png
+  insp_im: ./datasets/dataset/flowers/flower_5.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_6.png
+  insp_im: ./datasets/dataset/flowers/flower_7.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_6.png
+  insp_im: ./datasets/dataset/flowers/flower_8.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_6.png
+  insp_im: ./datasets/dataset/flowers/flower_9.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_6.png
+  insp_im: ./datasets/dataset/flowers/flower_10.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_7.png
+  insp_im: ./datasets/dataset/flowers/flower_1.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_7.png
+  insp_im: ./datasets/dataset/flowers/flower_2.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_7.png
+  insp_im: ./datasets/dataset/flowers/flower_3.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_7.png
+  insp_im: ./datasets/dataset/flowers/flower_4.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_7.png
+  insp_im: ./datasets/dataset/flowers/flower_5.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_7.png
+  insp_im: ./datasets/dataset/flowers/flower_6.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_7.png
+  insp_im: ./datasets/dataset/flowers/flower_8.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_7.png
+  insp_im: ./datasets/dataset/flowers/flower_9.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_7.png
+  insp_im: ./datasets/dataset/flowers/flower_10.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_8.png
+  insp_im: ./datasets/dataset/flowers/flower_1.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_8.png
+  insp_im: ./datasets/dataset/flowers/flower_2.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_8.png
+  insp_im: ./datasets/dataset/flowers/flower_3.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_8.png
+  insp_im: ./datasets/dataset/flowers/flower_4.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_8.png
+  insp_im: ./datasets/dataset/flowers/flower_5.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_8.png
+  insp_im: ./datasets/dataset/flowers/flower_6.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_8.png
+  insp_im: ./datasets/dataset/flowers/flower_7.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_8.png
+  insp_im: ./datasets/dataset/flowers/flower_9.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_8.png
+  insp_im: ./datasets/dataset/flowers/flower_10.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_9.png
+  insp_im: ./datasets/dataset/flowers/flower_1.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_9.png
+  insp_im: ./datasets/dataset/flowers/flower_2.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_9.png
+  insp_im: ./datasets/dataset/flowers/flower_3.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_9.png
+  insp_im: ./datasets/dataset/flowers/flower_4.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_9.png
+  insp_im: ./datasets/dataset/flowers/flower_5.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_9.png
+  insp_im: ./datasets/dataset/flowers/flower_6.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_9.png
+  insp_im: ./datasets/dataset/flowers/flower_7.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_9.png
+  insp_im: ./datasets/dataset/flowers/flower_8.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_9.png
+  insp_im: ./datasets/dataset/flowers/flower_10.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_10.png
+  insp_im: ./datasets/dataset/flowers/flower_1.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_10.png
+  insp_im: ./datasets/dataset/flowers/flower_2.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_10.png
+  insp_im: ./datasets/dataset/flowers/flower_3.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_10.png
+  insp_im: ./datasets/dataset/flowers/flower_4.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_10.png
+  insp_im: ./datasets/dataset/flowers/flower_5.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_10.png
+  insp_im: ./datasets/dataset/flowers/flower_6.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_10.png
+  insp_im: ./datasets/dataset/flowers/flower_7.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_10.png
+  insp_im: ./datasets/dataset/flowers/flower_8.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+- src_im: ./datasets/dataset/flowers/flower_10.png
+  insp_im: ./datasets/dataset/flowers/flower_9.png
+  src_prompt: a flower
+  insp_prompt: a flower
+  src_tar_txt: a flower
+  insp_tar_txt: a flower
+# others/bags: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/others/bags/bag_1.png
+  insp_im: ./datasets/dataset/others/bags/bag_2.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_1.png
+  insp_im: ./datasets/dataset/others/bags/bag_3.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_1.png
+  insp_im: ./datasets/dataset/others/bags/bag_4.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_1.png
+  insp_im: ./datasets/dataset/others/bags/bag_5.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_2.png
+  insp_im: ./datasets/dataset/others/bags/bag_1.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_2.png
+  insp_im: ./datasets/dataset/others/bags/bag_3.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_2.png
+  insp_im: ./datasets/dataset/others/bags/bag_4.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_2.png
+  insp_im: ./datasets/dataset/others/bags/bag_5.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_3.png
+  insp_im: ./datasets/dataset/others/bags/bag_1.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_3.png
+  insp_im: ./datasets/dataset/others/bags/bag_2.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_3.png
+  insp_im: ./datasets/dataset/others/bags/bag_4.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_3.png
+  insp_im: ./datasets/dataset/others/bags/bag_5.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_4.png
+  insp_im: ./datasets/dataset/others/bags/bag_1.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_4.png
+  insp_im: ./datasets/dataset/others/bags/bag_2.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_4.png
+  insp_im: ./datasets/dataset/others/bags/bag_3.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_4.png
+  insp_im: ./datasets/dataset/others/bags/bag_5.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_5.png
+  insp_im: ./datasets/dataset/others/bags/bag_1.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_5.png
+  insp_im: ./datasets/dataset/others/bags/bag_2.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_5.png
+  insp_im: ./datasets/dataset/others/bags/bag_3.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+- src_im: ./datasets/dataset/others/bags/bag_5.png
+  insp_im: ./datasets/dataset/others/bags/bag_4.png
+  src_prompt: a bag
+  insp_prompt: a bag
+  src_tar_txt: a bag
+  insp_tar_txt: a bag
+# others/cars: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/others/cars/car_1.png
+  insp_im: ./datasets/dataset/others/cars/car_2.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_1.png
+  insp_im: ./datasets/dataset/others/cars/car_3.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_1.png
+  insp_im: ./datasets/dataset/others/cars/car_4.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_1.png
+  insp_im: ./datasets/dataset/others/cars/car_5.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_2.png
+  insp_im: ./datasets/dataset/others/cars/car_1.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_2.png
+  insp_im: ./datasets/dataset/others/cars/car_3.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_2.png
+  insp_im: ./datasets/dataset/others/cars/car_4.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_2.png
+  insp_im: ./datasets/dataset/others/cars/car_5.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_3.png
+  insp_im: ./datasets/dataset/others/cars/car_1.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_3.png
+  insp_im: ./datasets/dataset/others/cars/car_2.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_3.png
+  insp_im: ./datasets/dataset/others/cars/car_4.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_3.png
+  insp_im: ./datasets/dataset/others/cars/car_5.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_4.png
+  insp_im: ./datasets/dataset/others/cars/car_1.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_4.png
+  insp_im: ./datasets/dataset/others/cars/car_2.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_4.png
+  insp_im: ./datasets/dataset/others/cars/car_3.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_4.png
+  insp_im: ./datasets/dataset/others/cars/car_5.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_5.png
+  insp_im: ./datasets/dataset/others/cars/car_1.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_5.png
+  insp_im: ./datasets/dataset/others/cars/car_2.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_5.png
+  insp_im: ./datasets/dataset/others/cars/car_3.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+- src_im: ./datasets/dataset/others/cars/car_5.png
+  insp_im: ./datasets/dataset/others/cars/car_4.png
+  src_prompt: a car
+  insp_prompt: a car
+  src_tar_txt: a car
+  insp_tar_txt: a car
+# others/furniture: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/others/furniture/armchair_1.png
+  insp_im: ./datasets/dataset/others/furniture/armchair_2.png
+  src_prompt: an armchair
+  insp_prompt: an armchair
+  src_tar_txt: an armchair
+  insp_tar_txt: an armchair
+- src_im: ./datasets/dataset/others/furniture/armchair_1.png
+  insp_im: ./datasets/dataset/others/furniture/chair.png
+  src_prompt: an armchair
+  insp_prompt: a chair
+  src_tar_txt: an armchair
+  insp_tar_txt: a chair
+- src_im: ./datasets/dataset/others/furniture/armchair_1.png
+  insp_im: ./datasets/dataset/others/furniture/sofa_1.png
+  src_prompt: an armchair
+  insp_prompt: a sofa
+  src_tar_txt: an armchair
+  insp_tar_txt: a sofa
+- src_im: ./datasets/dataset/others/furniture/armchair_1.png
+  insp_im: ./datasets/dataset/others/furniture/sofa_2.png
+  src_prompt: an armchair
+  insp_prompt: a sofa
+  src_tar_txt: an armchair
+  insp_tar_txt: a sofa
+- src_im: ./datasets/dataset/others/furniture/armchair_2.png
+  insp_im: ./datasets/dataset/others/furniture/armchair_1.png
+  src_prompt: an armchair
+  insp_prompt: an armchair
+  src_tar_txt: an armchair
+  insp_tar_txt: an armchair
+- src_im: ./datasets/dataset/others/furniture/armchair_2.png
+  insp_im: ./datasets/dataset/others/furniture/chair.png
+  src_prompt: an armchair
+  insp_prompt: a chair
+  src_tar_txt: an armchair
+  insp_tar_txt: a chair
+- src_im: ./datasets/dataset/others/furniture/armchair_2.png
+  insp_im: ./datasets/dataset/others/furniture/sofa_1.png
+  src_prompt: an armchair
+  insp_prompt: a sofa
+  src_tar_txt: an armchair
+  insp_tar_txt: a sofa
+- src_im: ./datasets/dataset/others/furniture/armchair_2.png
+  insp_im: ./datasets/dataset/others/furniture/sofa_2.png
+  src_prompt: an armchair
+  insp_prompt: a sofa
+  src_tar_txt: an armchair
+  insp_tar_txt: a sofa
+- src_im: ./datasets/dataset/others/furniture/chair.png
+  insp_im: ./datasets/dataset/others/furniture/armchair_1.png
+  src_prompt: a chair
+  insp_prompt: an armchair
+  src_tar_txt: a chair
+  insp_tar_txt: an armchair
+- src_im: ./datasets/dataset/others/furniture/chair.png
+  insp_im: ./datasets/dataset/others/furniture/armchair_2.png
+  src_prompt: a chair
+  insp_prompt: an armchair
+  src_tar_txt: a chair
+  insp_tar_txt: an armchair
+- src_im: ./datasets/dataset/others/furniture/chair.png
+  insp_im: ./datasets/dataset/others/furniture/sofa_1.png
+  src_prompt: a chair
+  insp_prompt: a sofa
+  src_tar_txt: a chair
+  insp_tar_txt: a sofa
+- src_im: ./datasets/dataset/others/furniture/chair.png
+  insp_im: ./datasets/dataset/others/furniture/sofa_2.png
+  src_prompt: a chair
+  insp_prompt: a sofa
+  src_tar_txt: a chair
+  insp_tar_txt: a sofa
+- src_im: ./datasets/dataset/others/furniture/sofa_1.png
+  insp_im: ./datasets/dataset/others/furniture/armchair_1.png
+  src_prompt: a sofa
+  insp_prompt: an armchair
+  src_tar_txt: a sofa
+  insp_tar_txt: an armchair
+- src_im: ./datasets/dataset/others/furniture/sofa_1.png
+  insp_im: ./datasets/dataset/others/furniture/armchair_2.png
+  src_prompt: a sofa
+  insp_prompt: an armchair
+  src_tar_txt: a sofa
+  insp_tar_txt: an armchair
+- src_im: ./datasets/dataset/others/furniture/sofa_1.png
+  insp_im: ./datasets/dataset/others/furniture/chair.png
+  src_prompt: a sofa
+  insp_prompt: a chair
+  src_tar_txt: a sofa
+  insp_tar_txt: a chair
+- src_im: ./datasets/dataset/others/furniture/sofa_1.png
+  insp_im: ./datasets/dataset/others/furniture/sofa_2.png
+  src_prompt: a sofa
+  insp_prompt: a sofa
+  src_tar_txt: a sofa
+  insp_tar_txt: a sofa
+- src_im: ./datasets/dataset/others/furniture/sofa_2.png
+  insp_im: ./datasets/dataset/others/furniture/armchair_1.png
+  src_prompt: a sofa
+  insp_prompt: an armchair
+  src_tar_txt: a sofa
+  insp_tar_txt: an armchair
+- src_im: ./datasets/dataset/others/furniture/sofa_2.png
+  insp_im: ./datasets/dataset/others/furniture/armchair_2.png
+  src_prompt: a sofa
+  insp_prompt: an armchair
+  src_tar_txt: a sofa
+  insp_tar_txt: an armchair
+- src_im: ./datasets/dataset/others/furniture/sofa_2.png
+  insp_im: ./datasets/dataset/others/furniture/chair.png
+  src_prompt: a sofa
+  insp_prompt: a chair
+  src_tar_txt: a sofa
+  insp_tar_txt: a chair
+- src_im: ./datasets/dataset/others/furniture/sofa_2.png
+  insp_im: ./datasets/dataset/others/furniture/sofa_1.png
+  src_prompt: a sofa
+  insp_prompt: a sofa
+  src_tar_txt: a sofa
+  insp_tar_txt: a sofa
+# others/vase: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/others/vase/vase_1.png
+  insp_im: ./datasets/dataset/others/vase/vase_2.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_1.png
+  insp_im: ./datasets/dataset/others/vase/vase_3.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_1.png
+  insp_im: ./datasets/dataset/others/vase/vase_4.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_1.png
+  insp_im: ./datasets/dataset/others/vase/vase_5.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_2.png
+  insp_im: ./datasets/dataset/others/vase/vase_1.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_2.png
+  insp_im: ./datasets/dataset/others/vase/vase_3.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_2.png
+  insp_im: ./datasets/dataset/others/vase/vase_4.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_2.png
+  insp_im: ./datasets/dataset/others/vase/vase_5.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_3.png
+  insp_im: ./datasets/dataset/others/vase/vase_1.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_3.png
+  insp_im: ./datasets/dataset/others/vase/vase_2.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_3.png
+  insp_im: ./datasets/dataset/others/vase/vase_4.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_3.png
+  insp_im: ./datasets/dataset/others/vase/vase_5.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_4.png
+  insp_im: ./datasets/dataset/others/vase/vase_1.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_4.png
+  insp_im: ./datasets/dataset/others/vase/vase_2.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_4.png
+  insp_im: ./datasets/dataset/others/vase/vase_3.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_4.png
+  insp_im: ./datasets/dataset/others/vase/vase_5.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_5.png
+  insp_im: ./datasets/dataset/others/vase/vase_1.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_5.png
+  insp_im: ./datasets/dataset/others/vase/vase_2.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_5.png
+  insp_im: ./datasets/dataset/others/vase/vase_3.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+- src_im: ./datasets/dataset/others/vase/vase_5.png
+  insp_im: ./datasets/dataset/others/vase/vase_4.png
+  src_prompt: a vase
+  insp_prompt: a vase
+  src_tar_txt: a vase
+  insp_tar_txt: a vase
+# special: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/special/cookie.png
+  insp_im: ./datasets/dataset/special/croissant.png
+  src_prompt: a cookie
+  insp_prompt: a croissant
+  src_tar_txt: a cookie
+  insp_tar_txt: a croissant
+- src_im: ./datasets/dataset/special/cookie.png
+  insp_im: ./datasets/dataset/special/cupcake.png
+  src_prompt: a cookie
+  insp_prompt: a cupcake
+  src_tar_txt: a cookie
+  insp_tar_txt: a cupcake
+- src_im: ./datasets/dataset/special/cookie.png
+  insp_im: ./datasets/dataset/special/doughnut.png
+  src_prompt: a cookie
+  insp_prompt: a doughnut
+  src_tar_txt: a cookie
+  insp_tar_txt: a doughnut
+- src_im: ./datasets/dataset/special/cookie.png
+  insp_im: ./datasets/dataset/special/pretzel.png
+  src_prompt: a cookie
+  insp_prompt: a pretzel
+  src_tar_txt: a cookie
+  insp_tar_txt: a pretzel
+- src_im: ./datasets/dataset/special/croissant.png
+  insp_im: ./datasets/dataset/special/cookie.png
+  src_prompt: a croissant
+  insp_prompt: a cookie
+  src_tar_txt: a croissant
+  insp_tar_txt: a cookie
+- src_im: ./datasets/dataset/special/croissant.png
+  insp_im: ./datasets/dataset/special/cupcake.png
+  src_prompt: a croissant
+  insp_prompt: a cupcake
+  src_tar_txt: a croissant
+  insp_tar_txt: a cupcake
+- src_im: ./datasets/dataset/special/croissant.png
+  insp_im: ./datasets/dataset/special/doughnut.png
+  src_prompt: a croissant
+  insp_prompt: a doughnut
+  src_tar_txt: a croissant
+  insp_tar_txt: a doughnut
+- src_im: ./datasets/dataset/special/croissant.png
+  insp_im: ./datasets/dataset/special/pretzel.png
+  src_prompt: a croissant
+  insp_prompt: a pretzel
+  src_tar_txt: a croissant
+  insp_tar_txt: a pretzel
+- src_im: ./datasets/dataset/special/cupcake.png
+  insp_im: ./datasets/dataset/special/cookie.png
+  src_prompt: a cupcake
+  insp_prompt: a cookie
+  src_tar_txt: a cupcake
+  insp_tar_txt: a cookie
+- src_im: ./datasets/dataset/special/cupcake.png
+  insp_im: ./datasets/dataset/special/croissant.png
+  src_prompt: a cupcake
+  insp_prompt: a croissant
+  src_tar_txt: a cupcake
+  insp_tar_txt: a croissant
+- src_im: ./datasets/dataset/special/cupcake.png
+  insp_im: ./datasets/dataset/special/doughnut.png
+  src_prompt: a cupcake
+  insp_prompt: a doughnut
+  src_tar_txt: a cupcake
+  insp_tar_txt: a doughnut
+- src_im: ./datasets/dataset/special/cupcake.png
+  insp_im: ./datasets/dataset/special/pretzel.png
+  src_prompt: a cupcake
+  insp_prompt: a pretzel
+  src_tar_txt: a cupcake
+  insp_tar_txt: a pretzel
+- src_im: ./datasets/dataset/special/doughnut.png
+  insp_im: ./datasets/dataset/special/cookie.png
+  src_prompt: a doughnut
+  insp_prompt: a cookie
+  src_tar_txt: a doughnut
+  insp_tar_txt: a cookie
+- src_im: ./datasets/dataset/special/doughnut.png
+  insp_im: ./datasets/dataset/special/croissant.png
+  src_prompt: a doughnut
+  insp_prompt: a croissant
+  src_tar_txt: a doughnut
+  insp_tar_txt: a croissant
+- src_im: ./datasets/dataset/special/doughnut.png
+  insp_im: ./datasets/dataset/special/cupcake.png
+  src_prompt: a doughnut
+  insp_prompt: a cupcake
+  src_tar_txt: a doughnut
+  insp_tar_txt: a cupcake
+- src_im: ./datasets/dataset/special/doughnut.png
+  insp_im: ./datasets/dataset/special/pretzel.png
+  src_prompt: a doughnut
+  insp_prompt: a pretzel
+  src_tar_txt: a doughnut
+  insp_tar_txt: a pretzel
+- src_im: ./datasets/dataset/special/pretzel.png
+  insp_im: ./datasets/dataset/special/cookie.png
+  src_prompt: a pretzel
+  insp_prompt: a cookie
+  src_tar_txt: a pretzel
+  insp_tar_txt: a cookie
+- src_im: ./datasets/dataset/special/pretzel.png
+  insp_im: ./datasets/dataset/special/croissant.png
+  src_prompt: a pretzel
+  insp_prompt: a croissant
+  src_tar_txt: a pretzel
+  insp_tar_txt: a croissant
+- src_im: ./datasets/dataset/special/pretzel.png
+  insp_im: ./datasets/dataset/special/cupcake.png
+  src_prompt: a pretzel
+  insp_prompt: a cupcake
+  src_tar_txt: a pretzel
+  insp_tar_txt: a cupcake
+- src_im: ./datasets/dataset/special/pretzel.png
+  insp_im: ./datasets/dataset/special/doughnut.png
+  src_prompt: a pretzel
+  insp_prompt: a doughnut
+  src_tar_txt: a pretzel
+  insp_tar_txt: a doughnut
+# others/hat: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/others/hat/hat_3.png
+  insp_im: ./datasets/dataset/others/hat/hat_2.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_3.png
+  insp_im: ./datasets/dataset/others/hat/hat_5.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_3.png
+  insp_im: ./datasets/dataset/others/hat/hat_4.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_3.png
+  insp_im: ./datasets/dataset/others/hat/hat_1.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_2.png
+  insp_im: ./datasets/dataset/others/hat/hat_3.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_2.png
+  insp_im: ./datasets/dataset/others/hat/hat_5.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_2.png
+  insp_im: ./datasets/dataset/others/hat/hat_4.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_2.png
+  insp_im: ./datasets/dataset/others/hat/hat_1.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_5.png
+  insp_im: ./datasets/dataset/others/hat/hat_3.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_5.png
+  insp_im: ./datasets/dataset/others/hat/hat_2.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_5.png
+  insp_im: ./datasets/dataset/others/hat/hat_4.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_5.png
+  insp_im: ./datasets/dataset/others/hat/hat_1.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_4.png
+  insp_im: ./datasets/dataset/others/hat/hat_3.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_4.png
+  insp_im: ./datasets/dataset/others/hat/hat_2.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_4.png
+  insp_im: ./datasets/dataset/others/hat/hat_5.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_4.png
+  insp_im: ./datasets/dataset/others/hat/hat_1.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_1.png
+  insp_im: ./datasets/dataset/others/hat/hat_3.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_1.png
+  insp_im: ./datasets/dataset/others/hat/hat_2.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_1.png
+  insp_im: ./datasets/dataset/others/hat/hat_5.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+- src_im: ./datasets/dataset/others/hat/hat_1.png
+  insp_im: ./datasets/dataset/others/hat/hat_4.png
+  src_prompt: a hat
+  insp_prompt: a hat
+  src_tar_txt: a hat
+  insp_tar_txt: a hat
+# others/shoe: 5 images, 20 directed pairs
+- src_im: ./datasets/dataset/others/shoe/shoe_3.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_5.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_3.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_4.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_3.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_1.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_3.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_2.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_5.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_3.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_5.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_4.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_5.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_1.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_5.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_2.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_4.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_3.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_4.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_5.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_4.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_1.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_4.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_2.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_1.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_3.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_1.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_5.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_1.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_4.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_1.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_2.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_2.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_3.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_2.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_5.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_2.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_4.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe
+- src_im: ./datasets/dataset/others/shoe/shoe_2.png
+  insp_im: ./datasets/dataset/others/shoe/shoe_1.png
+  src_prompt: a shoe
+  insp_prompt: a shoe
+  src_tar_txt: a shoe
+  insp_tar_txt: a shoe

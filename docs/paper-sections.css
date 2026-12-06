@@ -1,0 +1,74 @@
+/* Paper sections and stable explorer layout. */
+/* Override Bootstrap's [hidden] display rule while keeping controls invisible and inactive. */
+.teaser-explorer .teaser-controls[hidden] {
+    display: flex !important;
+    visibility: hidden;
+}
+
+.paper-section .figure-caption {
+    max-width: 960px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+}
+
+.paper-section .space-diagram {
+    width: 100%;
+    max-width: 760px;
+    height: auto;
+}
+
+.results-explorer .teaser-examples {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-content: start;
+    height: 360px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    scroll-snap-type: none;
+}
+
+.results-explorer .teaser-examples button, .expanded-explorer .teaser-examples button {
+    scroll-snap-align: none;
+}
+
+.results-explorer #results-status {
+    min-height: 1.5em;
+    font-size: 1rem;
+}
+
+@media (max-width: 767px) {
+    .results-explorer .teaser-examples {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        height: 280px;
+    }
+}
+
+.expanded-explorer .teaser-examples {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    overflow:visible;
+    margin-bottom:0;
+}
+.expanded-explorer .teaser-examples button[hidden] { display:none; }
+.expanded-explorer .teaser-examples:not(.carousel-ready) button:nth-child(n+5) { display:none; }
+.example-carousel { position:relative; padding-inline:16px; }
+.example-carousel .teaser-examples { margin-top:12px; padding-inline:22px; }
+.teaser-explorer .example-carousel-arrow { position:absolute; top:50%; transform:translateY(-50%); z-index:3; display:flex; align-items:center; justify-content:center; width:32px; height:32px; padding:0; border:1px solid #aeb9c5; border-radius:50%; background:white; color:#253649; box-shadow:0 2px 4px #00000014; }
+.example-carousel-arrow:first-child { left:0; }
+.example-carousel-arrow:last-child { right:0; }
+.carousel-chevron { display:block; width:8px; height:8px; border-top:2px solid currentColor; border-right:2px solid currentColor; transform:translateX(-2px) rotate(45deg); }
+.carousel-chevron-left { transform:translateX(2px) rotate(-135deg); }
+.teaser-explorer .example-carousel-arrow:hover { background:#dce9fb; border-color:#0d6efd; color:#0d6efd; }
+.teaser-explorer .example-carousel-arrow:active { background:#cbdcf5; box-shadow:none; }
+.teaser-explorer .example-carousel-navigation { display:flex; align-items:center; justify-content:center; gap:2px; margin:4px 0 4px; }
+.teaser-explorer .example-carousel-navigation button { display:flex; align-items:center; justify-content:center; flex:0 0 28px; width:28px; height:28px; padding:0; border:0; border-radius:0; background:transparent; }
+.teaser-explorer .example-carousel-navigation button:hover .example-carousel-dot { background:#0d6efd; }
+.example-carousel-dot { width:7px; height:7px; border-radius:50%; background:#aab5c2; }
+.example-carousel-navigation [aria-current="page"] .example-carousel-dot { background:#0d6efd; }
+.example-carousel-announcement { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+@media(max-width:767px) {
+    .expanded-explorer .teaser-examples { grid-template-columns:repeat(2,minmax(0,1fr)); overflow:visible; }
+    .expanded-explorer .teaser-examples button { min-width:0; }
+}
